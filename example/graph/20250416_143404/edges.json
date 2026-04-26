@@ -1,0 +1,6811 @@
+{
+    "face_n315_wall_f_6": {
+        "source": "face_n315",
+        "target": "wall_f_6",
+        "attributes": {}
+    },
+    "face_n315_wall_f_31": {
+        "source": "face_n315",
+        "target": "wall_f_31",
+        "attributes": {}
+    },
+    "face_n315_face_n309": {
+        "source": "face_n315",
+        "target": "face_n309",
+        "attributes": {}
+    },
+    "face_n315_face_n316": {
+        "source": "face_n315",
+        "target": "face_n316",
+        "attributes": {}
+    },
+    "face_n315_wall_n287": {
+        "source": "face_n315",
+        "target": "wall_n287",
+        "attributes": {}
+    },
+    "face_n315_wall_n290": {
+        "source": "face_n315",
+        "target": "wall_n290",
+        "attributes": {}
+    },
+    "face_n315_face_n307": {
+        "source": "face_n315",
+        "target": "face_n307",
+        "attributes": {}
+    },
+    "face_n315_face_n313": {
+        "source": "face_n315",
+        "target": "face_n313",
+        "attributes": {}
+    },
+    "face_f_131_face_n333": {
+        "source": "face_f_131",
+        "target": "face_n333",
+        "attributes": {}
+    },
+    "face_f_131_wall_f_112": {
+        "source": "face_f_131",
+        "target": "wall_f_112",
+        "attributes": {}
+    },
+    "face_f_131_wall_f_134": {
+        "source": "face_f_131",
+        "target": "wall_f_134",
+        "attributes": {}
+    },
+    "face_f_131_wall_f_113": {
+        "source": "face_f_131",
+        "target": "wall_f_113",
+        "attributes": {}
+    },
+    "face_f_131_wall_f_135": {
+        "source": "face_f_131",
+        "target": "wall_f_135",
+        "attributes": {}
+    },
+    "face_f_131_face_n330": {
+        "source": "face_f_131",
+        "target": "face_n330",
+        "attributes": {}
+    },
+    "face_f_38_face_n310": {
+        "source": "face_f_38",
+        "target": "face_n310",
+        "attributes": {}
+    },
+    "face_f_38_face_n316": {
+        "source": "face_f_38",
+        "target": "face_n316",
+        "attributes": {}
+    },
+    "face_f_38_wall_f_16": {
+        "source": "face_f_38",
+        "target": "wall_f_16",
+        "attributes": {}
+    },
+    "face_f_38_wall_f_41": {
+        "source": "face_f_38",
+        "target": "wall_f_41",
+        "attributes": {}
+    },
+    "face_f_38_face_n305": {
+        "source": "face_f_38",
+        "target": "face_n305",
+        "attributes": {}
+    },
+    "face_f_38_face_n311": {
+        "source": "face_f_38",
+        "target": "face_n311",
+        "attributes": {}
+    },
+    "face_f_38_face_n307": {
+        "source": "face_f_38",
+        "target": "face_n307",
+        "attributes": {}
+    },
+    "face_f_38_face_n313": {
+        "source": "face_f_38",
+        "target": "face_n313",
+        "attributes": {}
+    },
+    "face_n346_sky_n346": {
+        "source": "face_n346",
+        "target": "sky_n346",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "face_n346_face_n347": {
+        "source": "face_n346",
+        "target": "face_n347",
+        "attributes": {}
+    },
+    "face_n346_sky_n347": {
+        "source": "face_n346",
+        "target": "sky_n347",
+        "attributes": {}
+    },
+    "face_n346_sky_n345": {
+        "source": "face_n346",
+        "target": "sky_n345",
+        "attributes": {}
+    },
+    "face_n322_face_n329": {
+        "source": "face_n322",
+        "target": "face_n329",
+        "attributes": {}
+    },
+    "face_n322_face_n328": {
+        "source": "face_n322",
+        "target": "face_n328",
+        "attributes": {}
+    },
+    "face_f_132_wall_f_115": {
+        "source": "face_f_132",
+        "target": "wall_f_115",
+        "attributes": {}
+    },
+    "face_f_132_wall_f_137": {
+        "source": "face_f_132",
+        "target": "wall_f_137",
+        "attributes": {}
+    },
+    "face_f_132_wall_f_116": {
+        "source": "face_f_132",
+        "target": "wall_f_116",
+        "attributes": {}
+    },
+    "face_f_132_wall_f_138": {
+        "source": "face_f_132",
+        "target": "wall_f_138",
+        "attributes": {}
+    },
+    "face_f_132_wall_f_117": {
+        "source": "face_f_132",
+        "target": "wall_f_117",
+        "attributes": {}
+    },
+    "face_f_132_wall_f_139": {
+        "source": "face_f_132",
+        "target": "wall_f_139",
+        "attributes": {}
+    },
+    "face_n330_wall_f_108": {
+        "source": "face_n330",
+        "target": "wall_f_108",
+        "attributes": {}
+    },
+    "face_n330_wall_f_127": {
+        "source": "face_n330",
+        "target": "wall_f_127",
+        "attributes": {}
+    },
+    "face_n330_wall_f_114": {
+        "source": "face_n330",
+        "target": "wall_f_114",
+        "attributes": {}
+    },
+    "face_n330_wall_f_136": {
+        "source": "face_n330",
+        "target": "wall_f_136",
+        "attributes": {}
+    },
+    "face_n330_face_f_131": {
+        "source": "face_n330",
+        "target": "face_f_131",
+        "attributes": {}
+    },
+    "face_n330_wall_f_129": {
+        "source": "face_n330",
+        "target": "wall_f_129",
+        "attributes": {}
+    },
+    "face_n330_wall_n273": {
+        "source": "face_n330",
+        "target": "wall_n273",
+        "attributes": {}
+    },
+    "face_n330_face_n332": {
+        "source": "face_n330",
+        "target": "face_n332",
+        "attributes": {}
+    },
+    "face_n347_sky_n347": {
+        "source": "face_n347",
+        "target": "sky_n347",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "face_n347_sky_n346": {
+        "source": "face_n347",
+        "target": "sky_n346",
+        "attributes": {}
+    },
+    "face_n319_face_n323": {
+        "source": "face_n319",
+        "target": "face_n323",
+        "attributes": {}
+    },
+    "face_n319_face_n326": {
+        "source": "face_n319",
+        "target": "face_n326",
+        "attributes": {}
+    },
+    "face_n319_face_n321": {
+        "source": "face_n319",
+        "target": "face_n321",
+        "attributes": {}
+    },
+    "face_n319_face_n328": {
+        "source": "face_n319",
+        "target": "face_n328",
+        "attributes": {}
+    },
+    "face_f_39_wall_f_19": {
+        "source": "face_f_39",
+        "target": "wall_f_19",
+        "attributes": {}
+    },
+    "face_f_39_wall_f_44": {
+        "source": "face_f_39",
+        "target": "wall_f_44",
+        "attributes": {}
+    },
+    "face_f_39_wall_f_20": {
+        "source": "face_f_39",
+        "target": "wall_f_20",
+        "attributes": {}
+    },
+    "face_f_39_wall_f_45": {
+        "source": "face_f_39",
+        "target": "wall_f_45",
+        "attributes": {}
+    },
+    "face_f_39_wall_f_21": {
+        "source": "face_f_39",
+        "target": "wall_f_21",
+        "attributes": {}
+    },
+    "face_f_39_wall_f_46": {
+        "source": "face_f_39",
+        "target": "wall_f_46",
+        "attributes": {}
+    },
+    "face_n317_face_n324": {
+        "source": "face_n317",
+        "target": "face_n324",
+        "attributes": {}
+    },
+    "face_n333_wall_f_98": {
+        "source": "face_n333",
+        "target": "wall_f_98",
+        "attributes": {}
+    },
+    "face_n333_wall_f_130": {
+        "source": "face_n333",
+        "target": "wall_f_130",
+        "attributes": {}
+    },
+    "face_n333_wall_f_111": {
+        "source": "face_n333",
+        "target": "wall_f_111",
+        "attributes": {}
+    },
+    "face_n333_wall_f_133": {
+        "source": "face_n333",
+        "target": "wall_f_133",
+        "attributes": {}
+    },
+    "face_n333_face_f_131": {
+        "source": "face_n333",
+        "target": "face_f_131",
+        "attributes": {}
+    },
+    "face_n333_wall_n295": {
+        "source": "face_n333",
+        "target": "wall_n295",
+        "attributes": {}
+    },
+    "face_n333_wall_n297": {
+        "source": "face_n333",
+        "target": "wall_n297",
+        "attributes": {}
+    },
+    "face_n333_face_n332": {
+        "source": "face_n333",
+        "target": "face_n332",
+        "attributes": {}
+    },
+    "face_n316_wall_f_12": {
+        "source": "face_n316",
+        "target": "wall_f_12",
+        "attributes": {}
+    },
+    "face_n316_wall_f_37": {
+        "source": "face_n316",
+        "target": "wall_f_37",
+        "attributes": {}
+    },
+    "face_n316_face_n310": {
+        "source": "face_n316",
+        "target": "face_n310",
+        "attributes": {}
+    },
+    "face_n316_wall_f_15": {
+        "source": "face_n316",
+        "target": "wall_f_15",
+        "attributes": {}
+    },
+    "face_n316_wall_f_40": {
+        "source": "face_n316",
+        "target": "wall_f_40",
+        "attributes": {}
+    },
+    "face_n316_face_f_38": {
+        "source": "face_n316",
+        "target": "face_f_38",
+        "attributes": {}
+    },
+    "face_n316_wall_n286": {
+        "source": "face_n316",
+        "target": "wall_n286",
+        "attributes": {}
+    },
+    "face_n316_wall_n289": {
+        "source": "face_n316",
+        "target": "wall_n289",
+        "attributes": {}
+    },
+    "face_n316_face_n309": {
+        "source": "face_n316",
+        "target": "face_n309",
+        "attributes": {}
+    },
+    "face_n316_face_n315": {
+        "source": "face_n316",
+        "target": "face_n315",
+        "attributes": {}
+    },
+    "face_n321_face_n323": {
+        "source": "face_n321",
+        "target": "face_n323",
+        "attributes": {}
+    },
+    "face_n321_face_n328": {
+        "source": "face_n321",
+        "target": "face_n328",
+        "attributes": {}
+    },
+    "face_n321_face_n322": {
+        "source": "face_n321",
+        "target": "face_n322",
+        "attributes": {}
+    },
+    "face_n321_face_n329": {
+        "source": "face_n321",
+        "target": "face_n329",
+        "attributes": {}
+    },
+    "face_n321_face_n326": {
+        "source": "face_n321",
+        "target": "face_n326",
+        "attributes": {}
+    },
+    "face_n326_wall_f_36": {
+        "source": "face_n326",
+        "target": "wall_f_36",
+        "attributes": {}
+    },
+    "face_n326_face_n319": {
+        "source": "face_n326",
+        "target": "face_n319",
+        "attributes": {}
+    },
+    "face_n326_face_n323": {
+        "source": "face_n326",
+        "target": "face_n323",
+        "attributes": {}
+    },
+    "face_n326_wall_f_43": {
+        "source": "face_n326",
+        "target": "wall_f_43",
+        "attributes": {}
+    },
+    "face_n326_wall_f_56": {
+        "source": "face_n326",
+        "target": "wall_f_56",
+        "attributes": {}
+    },
+    "face_n326_face_f_51": {
+        "source": "face_n326",
+        "target": "face_f_51",
+        "attributes": {}
+    },
+    "face_n326_wall_n250": {
+        "source": "face_n326",
+        "target": "wall_n250",
+        "attributes": {}
+    },
+    "face_n326_face_n328": {
+        "source": "face_n326",
+        "target": "face_n328",
+        "attributes": {}
+    },
+    "face_f_51_face_n322": {
+        "source": "face_f_51",
+        "target": "face_n322",
+        "attributes": {}
+    },
+    "face_f_51_face_n329": {
+        "source": "face_f_51",
+        "target": "face_n329",
+        "attributes": {}
+    },
+    "face_f_51_wall_f_41": {
+        "source": "face_f_51",
+        "target": "wall_f_41",
+        "attributes": {}
+    },
+    "face_f_51_wall_f_54": {
+        "source": "face_f_51",
+        "target": "wall_f_54",
+        "attributes": {}
+    },
+    "face_f_51_face_n317": {
+        "source": "face_f_51",
+        "target": "face_n317",
+        "attributes": {}
+    },
+    "face_f_51_face_n324": {
+        "source": "face_f_51",
+        "target": "face_n324",
+        "attributes": {}
+    },
+    "face_f_51_face_n319": {
+        "source": "face_f_51",
+        "target": "face_n319",
+        "attributes": {}
+    },
+    "face_f_51_face_n326": {
+        "source": "face_f_51",
+        "target": "face_n326",
+        "attributes": {}
+    },
+    "face_n324_wall_f_32": {
+        "source": "face_n324",
+        "target": "wall_f_32",
+        "attributes": {}
+    },
+    "face_n324_face_n317": {
+        "source": "face_n324",
+        "target": "face_n317",
+        "attributes": {}
+    },
+    "face_n324_wall_f_33": {
+        "source": "face_n324",
+        "target": "wall_f_33",
+        "attributes": {}
+    },
+    "face_n324_wall_f_34": {
+        "source": "face_n324",
+        "target": "wall_f_34",
+        "attributes": {}
+    },
+    "face_n324_wall_f_42": {
+        "source": "face_n324",
+        "target": "wall_f_42",
+        "attributes": {}
+    },
+    "face_n324_wall_f_55": {
+        "source": "face_n324",
+        "target": "wall_f_55",
+        "attributes": {}
+    },
+    "face_n324_face_f_51": {
+        "source": "face_n324",
+        "target": "face_f_51",
+        "attributes": {}
+    },
+    "face_n324_wall_n288": {
+        "source": "face_n324",
+        "target": "wall_n288",
+        "attributes": {}
+    },
+    "face_f_159_wall_f_149": {
+        "source": "face_f_159",
+        "target": "wall_f_149",
+        "attributes": {}
+    },
+    "face_f_159_wall_f_160": {
+        "source": "face_f_159",
+        "target": "wall_f_160",
+        "attributes": {}
+    },
+    "face_f_159_wall_f_150": {
+        "source": "face_f_159",
+        "target": "wall_f_150",
+        "attributes": {}
+    },
+    "face_f_159_wall_f_161": {
+        "source": "face_f_159",
+        "target": "wall_f_161",
+        "attributes": {}
+    },
+    "face_f_159_wall_f_151": {
+        "source": "face_f_159",
+        "target": "wall_f_151",
+        "attributes": {}
+    },
+    "face_f_159_wall_f_162": {
+        "source": "face_f_159",
+        "target": "wall_f_162",
+        "attributes": {}
+    },
+    "face_f_52_wall_f_44": {
+        "source": "face_f_52",
+        "target": "wall_f_44",
+        "attributes": {}
+    },
+    "face_f_52_wall_f_57": {
+        "source": "face_f_52",
+        "target": "wall_f_57",
+        "attributes": {}
+    },
+    "face_f_52_wall_f_45": {
+        "source": "face_f_52",
+        "target": "wall_f_45",
+        "attributes": {}
+    },
+    "face_f_52_wall_f_58": {
+        "source": "face_f_52",
+        "target": "wall_f_58",
+        "attributes": {}
+    },
+    "face_f_52_wall_f_46": {
+        "source": "face_f_52",
+        "target": "wall_f_46",
+        "attributes": {}
+    },
+    "face_f_52_wall_f_59": {
+        "source": "face_f_52",
+        "target": "wall_f_59",
+        "attributes": {}
+    },
+    "face_f_52_wall_f_60": {
+        "source": "face_f_52",
+        "target": "wall_f_60",
+        "attributes": {}
+    },
+    "face_n334_face_n339": {
+        "source": "face_n334",
+        "target": "face_n339",
+        "attributes": {}
+    },
+    "face_n334_wall_f_134": {
+        "source": "face_n334",
+        "target": "wall_f_134",
+        "attributes": {}
+    },
+    "face_n334_wall_f_135": {
+        "source": "face_n334",
+        "target": "wall_f_135",
+        "attributes": {}
+    },
+    "face_n334_face_n336": {
+        "source": "face_n334",
+        "target": "face_n336",
+        "attributes": {}
+    },
+    "face_n329_wall_f_37": {
+        "source": "face_n329",
+        "target": "wall_f_37",
+        "attributes": {}
+    },
+    "face_n329_face_n322": {
+        "source": "face_n329",
+        "target": "face_n322",
+        "attributes": {}
+    },
+    "face_n329_wall_f_40": {
+        "source": "face_n329",
+        "target": "wall_f_40",
+        "attributes": {}
+    },
+    "face_n329_wall_f_53": {
+        "source": "face_n329",
+        "target": "wall_f_53",
+        "attributes": {}
+    },
+    "face_n329_face_f_51": {
+        "source": "face_n329",
+        "target": "face_f_51",
+        "attributes": {}
+    },
+    "face_n329_wall_n289": {
+        "source": "face_n329",
+        "target": "wall_n289",
+        "attributes": {}
+    },
+    "face_n329_face_n321": {
+        "source": "face_n329",
+        "target": "face_n321",
+        "attributes": {}
+    },
+    "face_n329_face_n328": {
+        "source": "face_n329",
+        "target": "face_n328",
+        "attributes": {}
+    },
+    "face_n328_wall_f_31": {
+        "source": "face_n328",
+        "target": "wall_f_31",
+        "attributes": {}
+    },
+    "face_n328_face_n321": {
+        "source": "face_n328",
+        "target": "face_n321",
+        "attributes": {}
+    },
+    "face_n328_face_n323": {
+        "source": "face_n328",
+        "target": "face_n323",
+        "attributes": {}
+    },
+    "face_n328_face_n329": {
+        "source": "face_n328",
+        "target": "face_n329",
+        "attributes": {}
+    },
+    "face_n328_wall_n290": {
+        "source": "face_n328",
+        "target": "wall_n290",
+        "attributes": {}
+    },
+    "face_n328_face_n319": {
+        "source": "face_n328",
+        "target": "face_n319",
+        "attributes": {}
+    },
+    "face_n328_face_n326": {
+        "source": "face_n328",
+        "target": "face_n326",
+        "attributes": {}
+    },
+    "face_n339_wall_f_130": {
+        "source": "face_n339",
+        "target": "wall_f_130",
+        "attributes": {}
+    },
+    "face_n339_wall_f_133": {
+        "source": "face_n339",
+        "target": "wall_f_133",
+        "attributes": {}
+    },
+    "face_n339_face_n334": {
+        "source": "face_n339",
+        "target": "face_n334",
+        "attributes": {}
+    },
+    "face_n339_wall_n297": {
+        "source": "face_n339",
+        "target": "wall_n297",
+        "attributes": {}
+    },
+    "face_n339_face_n338": {
+        "source": "face_n339",
+        "target": "face_n338",
+        "attributes": {}
+    },
+    "face_n299_wall_f_7": {
+        "source": "face_n299",
+        "target": "wall_f_7",
+        "attributes": {}
+    },
+    "face_n299_wall_f_8": {
+        "source": "face_n299",
+        "target": "wall_f_8",
+        "attributes": {}
+    },
+    "face_n299_wall_f_9": {
+        "source": "face_n299",
+        "target": "wall_f_9",
+        "attributes": {}
+    },
+    "face_n299_wall_f_17": {
+        "source": "face_n299",
+        "target": "wall_f_17",
+        "attributes": {}
+    },
+    "face_n299_face_f_13": {
+        "source": "face_n299",
+        "target": "face_f_13",
+        "attributes": {}
+    },
+    "face_n299_wall_n285": {
+        "source": "face_n299",
+        "target": "wall_n285",
+        "attributes": {}
+    },
+    "face_f_80_wall_f_53": {
+        "source": "face_f_80",
+        "target": "wall_f_53",
+        "attributes": {}
+    },
+    "face_f_80_wall_f_82": {
+        "source": "face_f_80",
+        "target": "wall_f_82",
+        "attributes": {}
+    },
+    "face_f_80_face_f_50": {
+        "source": "face_f_80",
+        "target": "face_f_50",
+        "attributes": {}
+    },
+    "face_f_80_wall_f_54": {
+        "source": "face_f_80",
+        "target": "wall_f_54",
+        "attributes": {}
+    },
+    "face_f_80_wall_f_83": {
+        "source": "face_f_80",
+        "target": "wall_f_83",
+        "attributes": {}
+    },
+    "face_f_80_wall_f_55": {
+        "source": "face_f_80",
+        "target": "wall_f_55",
+        "attributes": {}
+    },
+    "face_f_80_wall_f_84": {
+        "source": "face_f_80",
+        "target": "wall_f_84",
+        "attributes": {}
+    },
+    "face_f_80_wall_f_56": {
+        "source": "face_f_80",
+        "target": "wall_f_56",
+        "attributes": {}
+    },
+    "face_f_80_wall_f_85": {
+        "source": "face_f_80",
+        "target": "wall_f_85",
+        "attributes": {}
+    },
+    "face_n332_wall_f_97": {
+        "source": "face_n332",
+        "target": "wall_f_97",
+        "attributes": {}
+    },
+    "face_n332_wall_f_128": {
+        "source": "face_n332",
+        "target": "wall_f_128",
+        "attributes": {}
+    },
+    "face_n332_face_n333": {
+        "source": "face_n332",
+        "target": "face_n333",
+        "attributes": {}
+    },
+    "face_n332_wall_n296": {
+        "source": "face_n332",
+        "target": "wall_n296",
+        "attributes": {}
+    },
+    "face_n332_wall_n298": {
+        "source": "face_n332",
+        "target": "wall_n298",
+        "attributes": {}
+    },
+    "face_n332_face_n330": {
+        "source": "face_n332",
+        "target": "face_n330",
+        "attributes": {}
+    },
+    "face_n304_wall_f_12": {
+        "source": "face_n304",
+        "target": "wall_f_12",
+        "attributes": {}
+    },
+    "face_n304_wall_f_15": {
+        "source": "face_n304",
+        "target": "wall_f_15",
+        "attributes": {}
+    },
+    "face_n304_face_f_13": {
+        "source": "face_n304",
+        "target": "face_f_13",
+        "attributes": {}
+    },
+    "face_n304_wall_n286": {
+        "source": "face_n304",
+        "target": "wall_n286",
+        "attributes": {}
+    },
+    "face_n304_face_n303": {
+        "source": "face_n304",
+        "target": "face_n303",
+        "attributes": {}
+    },
+    "face_n301_wall_f_11": {
+        "source": "face_n301",
+        "target": "wall_f_11",
+        "attributes": {}
+    },
+    "face_n301_wall_f_18": {
+        "source": "face_n301",
+        "target": "wall_f_18",
+        "attributes": {}
+    },
+    "face_n301_face_f_13": {
+        "source": "face_n301",
+        "target": "face_f_13",
+        "attributes": {}
+    },
+    "face_n301_wall_n247": {
+        "source": "face_n301",
+        "target": "wall_n247",
+        "attributes": {}
+    },
+    "face_n301_face_n303": {
+        "source": "face_n301",
+        "target": "face_n303",
+        "attributes": {}
+    },
+    "face_f_81_wall_f_57": {
+        "source": "face_f_81",
+        "target": "wall_f_57",
+        "attributes": {}
+    },
+    "face_f_81_wall_f_86": {
+        "source": "face_f_81",
+        "target": "wall_f_86",
+        "attributes": {}
+    },
+    "face_f_81_wall_f_58": {
+        "source": "face_f_81",
+        "target": "wall_f_58",
+        "attributes": {}
+    },
+    "face_f_81_wall_f_87": {
+        "source": "face_f_81",
+        "target": "wall_f_87",
+        "attributes": {}
+    },
+    "face_f_81_wall_f_59": {
+        "source": "face_f_81",
+        "target": "wall_f_59",
+        "attributes": {}
+    },
+    "face_f_81_wall_f_88": {
+        "source": "face_f_81",
+        "target": "wall_f_88",
+        "attributes": {}
+    },
+    "face_f_81_wall_f_60": {
+        "source": "face_f_81",
+        "target": "wall_f_60",
+        "attributes": {}
+    },
+    "face_n338_wall_f_128": {
+        "source": "face_n338",
+        "target": "wall_f_128",
+        "attributes": {}
+    },
+    "face_n338_face_n339": {
+        "source": "face_n338",
+        "target": "face_n339",
+        "attributes": {}
+    },
+    "face_n338_wall_n298": {
+        "source": "face_n338",
+        "target": "wall_n298",
+        "attributes": {}
+    },
+    "face_n338_face_n336": {
+        "source": "face_n338",
+        "target": "face_n336",
+        "attributes": {}
+    },
+    "face_n307_face_n313": {
+        "source": "face_n307",
+        "target": "face_n313",
+        "attributes": {}
+    },
+    "face_n307_face_n309": {
+        "source": "face_n307",
+        "target": "face_n309",
+        "attributes": {}
+    },
+    "face_n307_face_n315": {
+        "source": "face_n307",
+        "target": "face_n315",
+        "attributes": {}
+    },
+    "face_n336_wall_f_127": {
+        "source": "face_n336",
+        "target": "wall_f_127",
+        "attributes": {}
+    },
+    "face_n336_wall_f_129": {
+        "source": "face_n336",
+        "target": "wall_f_129",
+        "attributes": {}
+    },
+    "face_n336_wall_f_136": {
+        "source": "face_n336",
+        "target": "wall_f_136",
+        "attributes": {}
+    },
+    "face_n336_face_n334": {
+        "source": "face_n336",
+        "target": "face_n334",
+        "attributes": {}
+    },
+    "face_n336_face_n338": {
+        "source": "face_n336",
+        "target": "face_n338",
+        "attributes": {}
+    },
+    "face_n310_face_n316": {
+        "source": "face_n310",
+        "target": "face_n316",
+        "attributes": {}
+    },
+    "face_n310_face_n315": {
+        "source": "face_n310",
+        "target": "face_n315",
+        "attributes": {}
+    },
+    "face_f_109_face_n347": {
+        "source": "face_f_109",
+        "target": "face_n347",
+        "attributes": {}
+    },
+    "face_f_109_sky_n347": {
+        "source": "face_f_109",
+        "target": "sky_n347",
+        "attributes": {}
+    },
+    "face_f_109_face_n344": {
+        "source": "face_f_109",
+        "target": "face_n344",
+        "attributes": {}
+    },
+    "face_f_109_sky_n344": {
+        "source": "face_f_109",
+        "target": "sky_n344",
+        "attributes": {}
+    },
+    "face_f_109_face_n343": {
+        "source": "face_f_109",
+        "target": "face_n343",
+        "attributes": {}
+    },
+    "face_f_109_sky_n343": {
+        "source": "face_f_109",
+        "target": "sky_n343",
+        "attributes": {}
+    },
+    "face_f_109_face_n345": {
+        "source": "face_f_109",
+        "target": "face_n345",
+        "attributes": {}
+    },
+    "face_f_109_sky_n345": {
+        "source": "face_f_109",
+        "target": "sky_n345",
+        "attributes": {}
+    },
+    "face_n342_sky_n342": {
+        "source": "face_n342",
+        "target": "sky_n342",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "face_n303_wall_f_6": {
+        "source": "face_n303",
+        "target": "wall_f_6",
+        "attributes": {}
+    },
+    "face_n303_face_n304": {
+        "source": "face_n303",
+        "target": "face_n304",
+        "attributes": {}
+    },
+    "face_n303_wall_n287": {
+        "source": "face_n303",
+        "target": "wall_n287",
+        "attributes": {}
+    },
+    "face_n303_face_n301": {
+        "source": "face_n303",
+        "target": "face_n301",
+        "attributes": {}
+    },
+    "face_f_14_wall_f_19": {
+        "source": "face_f_14",
+        "target": "wall_f_19",
+        "attributes": {}
+    },
+    "face_f_14_wall_f_20": {
+        "source": "face_f_14",
+        "target": "wall_f_20",
+        "attributes": {}
+    },
+    "face_f_14_wall_f_21": {
+        "source": "face_f_14",
+        "target": "wall_f_21",
+        "attributes": {}
+    },
+    "face_f_110_wall_f_86": {
+        "source": "face_f_110",
+        "target": "wall_f_86",
+        "attributes": {}
+    },
+    "face_f_110_wall_f_115": {
+        "source": "face_f_110",
+        "target": "wall_f_115",
+        "attributes": {}
+    },
+    "face_f_110_wall_f_87": {
+        "source": "face_f_110",
+        "target": "wall_f_87",
+        "attributes": {}
+    },
+    "face_f_110_wall_f_116": {
+        "source": "face_f_110",
+        "target": "wall_f_116",
+        "attributes": {}
+    },
+    "face_f_110_wall_f_88": {
+        "source": "face_f_110",
+        "target": "wall_f_88",
+        "attributes": {}
+    },
+    "face_f_110_wall_f_117": {
+        "source": "face_f_110",
+        "target": "wall_f_117",
+        "attributes": {}
+    },
+    "face_n305_face_n311": {
+        "source": "face_n305",
+        "target": "face_n311",
+        "attributes": {}
+    },
+    "face_n313_wall_f_11": {
+        "source": "face_n313",
+        "target": "wall_f_11",
+        "attributes": {}
+    },
+    "face_n313_wall_f_36": {
+        "source": "face_n313",
+        "target": "wall_f_36",
+        "attributes": {}
+    },
+    "face_n313_face_n307": {
+        "source": "face_n313",
+        "target": "face_n307",
+        "attributes": {}
+    },
+    "face_n313_wall_f_18": {
+        "source": "face_n313",
+        "target": "wall_f_18",
+        "attributes": {}
+    },
+    "face_n313_wall_f_43": {
+        "source": "face_n313",
+        "target": "wall_f_43",
+        "attributes": {}
+    },
+    "face_n313_face_f_38": {
+        "source": "face_n313",
+        "target": "face_f_38",
+        "attributes": {}
+    },
+    "face_n313_wall_n247": {
+        "source": "face_n313",
+        "target": "wall_n247",
+        "attributes": {}
+    },
+    "face_n313_wall_n250": {
+        "source": "face_n313",
+        "target": "wall_n250",
+        "attributes": {}
+    },
+    "face_n313_wall_n251": {
+        "source": "face_n313",
+        "target": "wall_n251",
+        "attributes": {}
+    },
+    "face_n313_face_n315": {
+        "source": "face_n313",
+        "target": "face_n315",
+        "attributes": {}
+    },
+    "face_n343_sky_n343": {
+        "source": "face_n343",
+        "target": "sky_n343",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "face_n311_wall_f_7": {
+        "source": "face_n311",
+        "target": "wall_f_7",
+        "attributes": {}
+    },
+    "face_n311_wall_f_32": {
+        "source": "face_n311",
+        "target": "wall_f_32",
+        "attributes": {}
+    },
+    "face_n311_face_n305": {
+        "source": "face_n311",
+        "target": "face_n305",
+        "attributes": {}
+    },
+    "face_n311_wall_f_8": {
+        "source": "face_n311",
+        "target": "wall_f_8",
+        "attributes": {}
+    },
+    "face_n311_wall_f_33": {
+        "source": "face_n311",
+        "target": "wall_f_33",
+        "attributes": {}
+    },
+    "face_n311_wall_f_9": {
+        "source": "face_n311",
+        "target": "wall_f_9",
+        "attributes": {}
+    },
+    "face_n311_wall_f_34": {
+        "source": "face_n311",
+        "target": "wall_f_34",
+        "attributes": {}
+    },
+    "face_n311_wall_f_17": {
+        "source": "face_n311",
+        "target": "wall_f_17",
+        "attributes": {}
+    },
+    "face_n311_wall_f_42": {
+        "source": "face_n311",
+        "target": "wall_f_42",
+        "attributes": {}
+    },
+    "face_n311_face_f_38": {
+        "source": "face_n311",
+        "target": "face_f_38",
+        "attributes": {}
+    },
+    "face_n311_wall_n285": {
+        "source": "face_n311",
+        "target": "wall_n285",
+        "attributes": {}
+    },
+    "face_n311_wall_n288": {
+        "source": "face_n311",
+        "target": "wall_n288",
+        "attributes": {}
+    },
+    "face_f_148_wall_f_137": {
+        "source": "face_f_148",
+        "target": "wall_f_137",
+        "attributes": {}
+    },
+    "face_f_148_wall_f_149": {
+        "source": "face_f_148",
+        "target": "wall_f_149",
+        "attributes": {}
+    },
+    "face_f_148_wall_f_138": {
+        "source": "face_f_148",
+        "target": "wall_f_138",
+        "attributes": {}
+    },
+    "face_f_148_wall_f_150": {
+        "source": "face_f_148",
+        "target": "wall_f_150",
+        "attributes": {}
+    },
+    "face_f_148_wall_f_139": {
+        "source": "face_f_148",
+        "target": "wall_f_139",
+        "attributes": {}
+    },
+    "face_f_148_wall_f_151": {
+        "source": "face_f_148",
+        "target": "wall_f_151",
+        "attributes": {}
+    },
+    "face_n344_sky_n344": {
+        "source": "face_n344",
+        "target": "sky_n344",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "face_n309_face_n315": {
+        "source": "face_n309",
+        "target": "face_n315",
+        "attributes": {}
+    },
+    "face_n309_face_n310": {
+        "source": "face_n309",
+        "target": "face_n310",
+        "attributes": {}
+    },
+    "face_n309_face_n316": {
+        "source": "face_n309",
+        "target": "face_n316",
+        "attributes": {}
+    },
+    "face_n309_face_n313": {
+        "source": "face_n309",
+        "target": "face_n313",
+        "attributes": {}
+    },
+    "face_f_13_face_n304": {
+        "source": "face_f_13",
+        "target": "face_n304",
+        "attributes": {}
+    },
+    "face_f_13_wall_f_16": {
+        "source": "face_f_13",
+        "target": "wall_f_16",
+        "attributes": {}
+    },
+    "face_f_13_face_n299": {
+        "source": "face_f_13",
+        "target": "face_n299",
+        "attributes": {}
+    },
+    "face_f_13_face_n301": {
+        "source": "face_f_13",
+        "target": "face_n301",
+        "attributes": {}
+    },
+    "face_n340_wall_f_161": {
+        "source": "face_n340",
+        "target": "wall_f_161",
+        "attributes": {}
+    },
+    "face_n340_face_n341": {
+        "source": "face_n340",
+        "target": "face_n341",
+        "attributes": {}
+    },
+    "face_n345_sky_n345": {
+        "source": "face_n345",
+        "target": "sky_n345",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "face_n345_face_n346": {
+        "source": "face_n345",
+        "target": "face_n346",
+        "attributes": {}
+    },
+    "face_n345_sky_n346": {
+        "source": "face_n345",
+        "target": "sky_n346",
+        "attributes": {}
+    },
+    "wall_f_150_face_f_148": {
+        "source": "wall_f_150",
+        "target": "face_f_148",
+        "attributes": {}
+    },
+    "wall_f_150_wall_f_149": {
+        "source": "wall_f_150",
+        "target": "wall_f_149",
+        "attributes": {}
+    },
+    "wall_f_150_wall_f_151": {
+        "source": "wall_f_150",
+        "target": "wall_f_151",
+        "attributes": {}
+    },
+    "wall_f_150_wall_f_161": {
+        "source": "wall_f_150",
+        "target": "wall_f_161",
+        "attributes": {}
+    },
+    "wall_f_150_face_f_159": {
+        "source": "wall_f_150",
+        "target": "face_f_159",
+        "attributes": {}
+    },
+    "wall_f_112_face_f_109": {
+        "source": "wall_f_112",
+        "target": "face_f_109",
+        "attributes": {}
+    },
+    "wall_f_112_face_n344": {
+        "source": "wall_f_112",
+        "target": "face_n344",
+        "attributes": {}
+    },
+    "wall_f_112_sky_n344": {
+        "source": "wall_f_112",
+        "target": "sky_n344",
+        "attributes": {}
+    },
+    "wall_f_112_wall_f_98": {
+        "source": "wall_f_112",
+        "target": "wall_f_98",
+        "attributes": {}
+    },
+    "wall_f_112_wall_f_99": {
+        "source": "wall_f_112",
+        "target": "wall_f_99",
+        "attributes": {}
+    },
+    "wall_f_112_wall_f_111": {
+        "source": "wall_f_112",
+        "target": "wall_f_111",
+        "attributes": {}
+    },
+    "wall_f_112_wall_f_113": {
+        "source": "wall_f_112",
+        "target": "wall_f_113",
+        "attributes": {}
+    },
+    "wall_f_112_wall_n280": {
+        "source": "wall_f_112",
+        "target": "wall_n280",
+        "attributes": {}
+    },
+    "wall_f_112_wall_n294": {
+        "source": "wall_f_112",
+        "target": "wall_n294",
+        "attributes": {}
+    },
+    "wall_f_112_wall_f_134": {
+        "source": "wall_f_112",
+        "target": "wall_f_134",
+        "attributes": {}
+    },
+    "wall_f_112_face_f_131": {
+        "source": "wall_f_112",
+        "target": "face_f_131",
+        "attributes": {}
+    },
+    "wall_f_42_face_f_38": {
+        "source": "wall_f_42",
+        "target": "face_f_38",
+        "attributes": {}
+    },
+    "wall_f_42_face_n305": {
+        "source": "wall_f_42",
+        "target": "face_n305",
+        "attributes": {}
+    },
+    "wall_f_42_face_n311": {
+        "source": "wall_f_42",
+        "target": "face_n311",
+        "attributes": {}
+    },
+    "wall_f_42_wall_f_32": {
+        "source": "wall_f_42",
+        "target": "wall_f_32",
+        "attributes": {}
+    },
+    "wall_f_42_wall_f_41": {
+        "source": "wall_f_42",
+        "target": "wall_f_41",
+        "attributes": {}
+    },
+    "wall_f_42_wall_f_43": {
+        "source": "wall_f_42",
+        "target": "wall_f_43",
+        "attributes": {}
+    },
+    "wall_f_42_wall_n250": {
+        "source": "wall_f_42",
+        "target": "wall_n250",
+        "attributes": {}
+    },
+    "wall_f_42_wall_n288": {
+        "source": "wall_f_42",
+        "target": "wall_n288",
+        "attributes": {}
+    },
+    "wall_f_42_wall_f_55": {
+        "source": "wall_f_42",
+        "target": "wall_f_55",
+        "attributes": {}
+    },
+    "wall_f_42_face_f_51": {
+        "source": "wall_f_42",
+        "target": "face_f_51",
+        "attributes": {}
+    },
+    "wall_f_42_face_n317": {
+        "source": "wall_f_42",
+        "target": "face_n317",
+        "attributes": {}
+    },
+    "wall_f_42_face_n324": {
+        "source": "wall_f_42",
+        "target": "face_n324",
+        "attributes": {}
+    },
+    "wall_n286_gls_n286": {
+        "source": "wall_n286",
+        "target": "gls_n286",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_n286_wall_f_6": {
+        "source": "wall_n286",
+        "target": "wall_f_6",
+        "attributes": {}
+    },
+    "wall_n286_wall_f_12": {
+        "source": "wall_n286",
+        "target": "wall_f_12",
+        "attributes": {}
+    },
+    "wall_n286_wall_n287": {
+        "source": "wall_n286",
+        "target": "wall_n287",
+        "attributes": {}
+    },
+    "wall_n286_face_n303": {
+        "source": "wall_n286",
+        "target": "face_n303",
+        "attributes": {}
+    },
+    "wall_n286_face_n304": {
+        "source": "wall_n286",
+        "target": "face_n304",
+        "attributes": {}
+    },
+    "wall_n286_wall_n289": {
+        "source": "wall_n286",
+        "target": "wall_n289",
+        "attributes": {}
+    },
+    "wall_n286_face_n309": {
+        "source": "wall_n286",
+        "target": "face_n309",
+        "attributes": {}
+    },
+    "wall_n286_face_n310": {
+        "source": "wall_n286",
+        "target": "face_n310",
+        "attributes": {}
+    },
+    "wall_n286_face_n315": {
+        "source": "wall_n286",
+        "target": "face_n315",
+        "attributes": {}
+    },
+    "wall_n286_face_n316": {
+        "source": "wall_n286",
+        "target": "face_n316",
+        "attributes": {}
+    },
+    "wall_f_151_face_f_148": {
+        "source": "wall_f_151",
+        "target": "face_f_148",
+        "attributes": {}
+    },
+    "wall_f_151_wall_f_150": {
+        "source": "wall_f_151",
+        "target": "wall_f_150",
+        "attributes": {}
+    },
+    "wall_f_151_wall_f_162": {
+        "source": "wall_f_151",
+        "target": "wall_f_162",
+        "attributes": {}
+    },
+    "wall_f_151_face_f_159": {
+        "source": "wall_f_151",
+        "target": "face_f_159",
+        "attributes": {}
+    },
+    "wall_f_6_gls_g_6": {
+        "source": "wall_f_6",
+        "target": "gls_g_6",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_6_wall_f_31": {
+        "source": "wall_f_6",
+        "target": "wall_f_31",
+        "attributes": {}
+    },
+    "wall_f_6_face_n309": {
+        "source": "wall_f_6",
+        "target": "face_n309",
+        "attributes": {}
+    },
+    "wall_f_6_face_n315": {
+        "source": "wall_f_6",
+        "target": "face_n315",
+        "attributes": {}
+    },
+    "wall_f_6_face_n303": {
+        "source": "wall_f_6",
+        "target": "face_n303",
+        "attributes": {}
+    },
+    "wall_f_6_wall_f_12": {
+        "source": "wall_f_6",
+        "target": "wall_f_12",
+        "attributes": {}
+    },
+    "wall_f_6_wall_n286": {
+        "source": "wall_f_6",
+        "target": "wall_n286",
+        "attributes": {}
+    },
+    "wall_f_6_wall_f_11": {
+        "source": "wall_f_6",
+        "target": "wall_f_11",
+        "attributes": {}
+    },
+    "wall_f_6_wall_n287": {
+        "source": "wall_f_6",
+        "target": "wall_n287",
+        "attributes": {}
+    },
+    "wall_n283_wall_f_107": {
+        "source": "wall_n283",
+        "target": "wall_f_107",
+        "attributes": {}
+    },
+    "wall_n283_wall_f_108": {
+        "source": "wall_n283",
+        "target": "wall_f_108",
+        "attributes": {}
+    },
+    "wall_n283_wall_n273": {
+        "source": "wall_n283",
+        "target": "wall_n273",
+        "attributes": {}
+    },
+    "wall_n283_wall_n282": {
+        "source": "wall_n283",
+        "target": "wall_n282",
+        "attributes": {}
+    },
+    "wall_n283_wall_n291": {
+        "source": "wall_n283",
+        "target": "wall_n291",
+        "attributes": {}
+    },
+    "wall_n283_wall_n292": {
+        "source": "wall_n283",
+        "target": "wall_n292",
+        "attributes": {}
+    },
+    "wall_n283_wall_n293": {
+        "source": "wall_n283",
+        "target": "wall_n293",
+        "attributes": {}
+    },
+    "wall_f_113_face_f_109": {
+        "source": "wall_f_113",
+        "target": "face_f_109",
+        "attributes": {}
+    },
+    "wall_f_113_face_n343": {
+        "source": "wall_f_113",
+        "target": "face_n343",
+        "attributes": {}
+    },
+    "wall_f_113_sky_n343": {
+        "source": "wall_f_113",
+        "target": "sky_n343",
+        "attributes": {}
+    },
+    "wall_f_113_wall_n280": {
+        "source": "wall_f_113",
+        "target": "wall_n280",
+        "attributes": {}
+    },
+    "wall_f_113_wall_n294": {
+        "source": "wall_f_113",
+        "target": "wall_n294",
+        "attributes": {}
+    },
+    "wall_f_113_wall_f_114": {
+        "source": "wall_f_113",
+        "target": "wall_f_114",
+        "attributes": {}
+    },
+    "wall_f_113_wall_n273": {
+        "source": "wall_f_113",
+        "target": "wall_n273",
+        "attributes": {}
+    },
+    "wall_f_113_wall_n293": {
+        "source": "wall_f_113",
+        "target": "wall_n293",
+        "attributes": {}
+    },
+    "wall_f_113_wall_f_135": {
+        "source": "wall_f_113",
+        "target": "wall_f_135",
+        "attributes": {}
+    },
+    "wall_f_113_face_f_131": {
+        "source": "wall_f_113",
+        "target": "face_f_131",
+        "attributes": {}
+    },
+    "wall_f_43_face_f_38": {
+        "source": "wall_f_43",
+        "target": "face_f_38",
+        "attributes": {}
+    },
+    "wall_f_43_face_n307": {
+        "source": "wall_f_43",
+        "target": "face_n307",
+        "attributes": {}
+    },
+    "wall_f_43_face_n313": {
+        "source": "wall_f_43",
+        "target": "face_n313",
+        "attributes": {}
+    },
+    "wall_f_43_wall_n289": {
+        "source": "wall_f_43",
+        "target": "wall_n289",
+        "attributes": {}
+    },
+    "wall_f_43_wall_n290": {
+        "source": "wall_f_43",
+        "target": "wall_n290",
+        "attributes": {}
+    },
+    "wall_f_43_wall_n250": {
+        "source": "wall_f_43",
+        "target": "wall_n250",
+        "attributes": {}
+    },
+    "wall_f_43_wall_n288": {
+        "source": "wall_f_43",
+        "target": "wall_n288",
+        "attributes": {}
+    },
+    "wall_f_43_wall_f_56": {
+        "source": "wall_f_43",
+        "target": "wall_f_56",
+        "attributes": {}
+    },
+    "wall_f_43_face_f_51": {
+        "source": "wall_f_43",
+        "target": "face_f_51",
+        "attributes": {}
+    },
+    "wall_f_43_face_n319": {
+        "source": "wall_f_43",
+        "target": "face_n319",
+        "attributes": {}
+    },
+    "wall_f_43_face_n326": {
+        "source": "wall_f_43",
+        "target": "face_n326",
+        "attributes": {}
+    },
+    "wall_n287_gls_n287": {
+        "source": "wall_n287",
+        "target": "gls_n287",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_n287_wall_f_6": {
+        "source": "wall_n287",
+        "target": "wall_f_6",
+        "attributes": {}
+    },
+    "wall_n287_wall_f_11": {
+        "source": "wall_n287",
+        "target": "wall_f_11",
+        "attributes": {}
+    },
+    "wall_n287_wall_f_15": {
+        "source": "wall_n287",
+        "target": "wall_f_15",
+        "attributes": {}
+    },
+    "wall_n287_wall_f_18": {
+        "source": "wall_n287",
+        "target": "wall_f_18",
+        "attributes": {}
+    },
+    "wall_n287_wall_n286": {
+        "source": "wall_n287",
+        "target": "wall_n286",
+        "attributes": {}
+    },
+    "wall_n287_face_n301": {
+        "source": "wall_n287",
+        "target": "face_n301",
+        "attributes": {}
+    },
+    "wall_n287_face_n303": {
+        "source": "wall_n287",
+        "target": "face_n303",
+        "attributes": {}
+    },
+    "wall_n287_wall_n290": {
+        "source": "wall_n287",
+        "target": "wall_n290",
+        "attributes": {}
+    },
+    "wall_n287_face_n307": {
+        "source": "wall_n287",
+        "target": "face_n307",
+        "attributes": {}
+    },
+    "wall_n287_face_n309": {
+        "source": "wall_n287",
+        "target": "face_n309",
+        "attributes": {}
+    },
+    "wall_n287_face_n313": {
+        "source": "wall_n287",
+        "target": "face_n313",
+        "attributes": {}
+    },
+    "wall_n287_face_n315": {
+        "source": "wall_n287",
+        "target": "face_n315",
+        "attributes": {}
+    },
+    "wall_n285_gls_n285": {
+        "source": "wall_n285",
+        "target": "gls_n285",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_n285_wall_f_9": {
+        "source": "wall_n285",
+        "target": "wall_f_9",
+        "attributes": {}
+    },
+    "wall_n285_wall_f_10": {
+        "source": "wall_n285",
+        "target": "wall_f_10",
+        "attributes": {}
+    },
+    "wall_n285_wall_f_17": {
+        "source": "wall_n285",
+        "target": "wall_f_17",
+        "attributes": {}
+    },
+    "wall_n285_wall_f_18": {
+        "source": "wall_n285",
+        "target": "wall_f_18",
+        "attributes": {}
+    },
+    "wall_n285_wall_n247": {
+        "source": "wall_n285",
+        "target": "wall_n247",
+        "attributes": {}
+    },
+    "wall_n285_wall_n288": {
+        "source": "wall_n285",
+        "target": "wall_n288",
+        "attributes": {}
+    },
+    "wall_n285_face_n305": {
+        "source": "wall_n285",
+        "target": "face_n305",
+        "attributes": {}
+    },
+    "wall_n285_face_n311": {
+        "source": "wall_n285",
+        "target": "face_n311",
+        "attributes": {}
+    },
+    "wall_n285_face_n299": {
+        "source": "wall_n285",
+        "target": "face_n299",
+        "attributes": {}
+    },
+    "wall_f_7_gls_g_4": {
+        "source": "wall_f_7",
+        "target": "gls_g_4",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_7_wall_f_32": {
+        "source": "wall_f_7",
+        "target": "wall_f_32",
+        "attributes": {}
+    },
+    "wall_f_7_face_n305": {
+        "source": "wall_f_7",
+        "target": "face_n305",
+        "attributes": {}
+    },
+    "wall_f_7_face_n311": {
+        "source": "wall_f_7",
+        "target": "face_n311",
+        "attributes": {}
+    },
+    "wall_f_7_wall_f_8": {
+        "source": "wall_f_7",
+        "target": "wall_f_8",
+        "attributes": {}
+    },
+    "wall_f_7_face_n299": {
+        "source": "wall_f_7",
+        "target": "face_n299",
+        "attributes": {}
+    },
+    "wall_f_7_wall_f_16": {
+        "source": "wall_f_7",
+        "target": "wall_f_16",
+        "attributes": {}
+    },
+    "wall_f_7_wall_f_17": {
+        "source": "wall_f_7",
+        "target": "wall_f_17",
+        "attributes": {}
+    },
+    "wall_f_114_face_f_109": {
+        "source": "wall_f_114",
+        "target": "face_f_109",
+        "attributes": {}
+    },
+    "wall_f_114_face_n345": {
+        "source": "wall_f_114",
+        "target": "face_n345",
+        "attributes": {}
+    },
+    "wall_f_114_sky_n345": {
+        "source": "wall_f_114",
+        "target": "sky_n345",
+        "attributes": {}
+    },
+    "wall_f_114_wall_n295": {
+        "source": "wall_f_114",
+        "target": "wall_n295",
+        "attributes": {}
+    },
+    "wall_f_114_wall_n296": {
+        "source": "wall_f_114",
+        "target": "wall_n296",
+        "attributes": {}
+    },
+    "wall_f_114_wall_n273": {
+        "source": "wall_f_114",
+        "target": "wall_n273",
+        "attributes": {}
+    },
+    "wall_f_114_wall_n293": {
+        "source": "wall_f_114",
+        "target": "wall_n293",
+        "attributes": {}
+    },
+    "wall_f_114_wall_f_136": {
+        "source": "wall_f_114",
+        "target": "wall_f_136",
+        "attributes": {}
+    },
+    "wall_f_114_face_f_131": {
+        "source": "wall_f_114",
+        "target": "face_f_131",
+        "attributes": {}
+    },
+    "wall_f_114_face_n330": {
+        "source": "wall_f_114",
+        "target": "face_n330",
+        "attributes": {}
+    },
+    "wall_f_44_face_f_39": {
+        "source": "wall_f_44",
+        "target": "face_f_39",
+        "attributes": {}
+    },
+    "wall_f_44_wall_f_57": {
+        "source": "wall_f_44",
+        "target": "wall_f_57",
+        "attributes": {}
+    },
+    "wall_f_44_face_f_52": {
+        "source": "wall_f_44",
+        "target": "face_f_52",
+        "attributes": {}
+    },
+    "wall_f_44_wall_n236": {
+        "source": "wall_f_44",
+        "target": "wall_n236",
+        "attributes": {}
+    },
+    "wall_f_44_wall_f_45": {
+        "source": "wall_f_44",
+        "target": "wall_f_45",
+        "attributes": {}
+    },
+    "wall_n288_gls_n288": {
+        "source": "wall_n288",
+        "target": "gls_n288",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_n288_wall_f_34": {
+        "source": "wall_n288",
+        "target": "wall_f_34",
+        "attributes": {}
+    },
+    "wall_n288_wall_f_35": {
+        "source": "wall_n288",
+        "target": "wall_f_35",
+        "attributes": {}
+    },
+    "wall_n288_wall_f_42": {
+        "source": "wall_n288",
+        "target": "wall_f_42",
+        "attributes": {}
+    },
+    "wall_n288_wall_f_43": {
+        "source": "wall_n288",
+        "target": "wall_f_43",
+        "attributes": {}
+    },
+    "wall_n288_wall_n250": {
+        "source": "wall_n288",
+        "target": "wall_n250",
+        "attributes": {}
+    },
+    "wall_n288_face_n305": {
+        "source": "wall_n288",
+        "target": "face_n305",
+        "attributes": {}
+    },
+    "wall_n288_face_n311": {
+        "source": "wall_n288",
+        "target": "face_n311",
+        "attributes": {}
+    },
+    "wall_n288_face_n317": {
+        "source": "wall_n288",
+        "target": "face_n317",
+        "attributes": {}
+    },
+    "wall_n288_face_n324": {
+        "source": "wall_n288",
+        "target": "face_n324",
+        "attributes": {}
+    },
+    "wall_f_8_gls_g_10": {
+        "source": "wall_f_8",
+        "target": "gls_g_10",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_8_wall_f_7": {
+        "source": "wall_f_8",
+        "target": "wall_f_7",
+        "attributes": {}
+    },
+    "wall_f_8_wall_f_33": {
+        "source": "wall_f_8",
+        "target": "wall_f_33",
+        "attributes": {}
+    },
+    "wall_f_8_face_n305": {
+        "source": "wall_f_8",
+        "target": "face_n305",
+        "attributes": {}
+    },
+    "wall_f_8_face_n311": {
+        "source": "wall_f_8",
+        "target": "face_n311",
+        "attributes": {}
+    },
+    "wall_f_8_wall_f_9": {
+        "source": "wall_f_8",
+        "target": "wall_f_9",
+        "attributes": {}
+    },
+    "wall_f_8_face_n299": {
+        "source": "wall_f_8",
+        "target": "face_n299",
+        "attributes": {}
+    },
+    "wall_f_82_face_f_50": {
+        "source": "wall_f_82",
+        "target": "face_f_50",
+        "attributes": {}
+    },
+    "wall_f_82_face_f_80": {
+        "source": "wall_f_82",
+        "target": "face_f_80",
+        "attributes": {}
+    },
+    "wall_f_82_wall_f_83": {
+        "source": "wall_f_82",
+        "target": "wall_f_83",
+        "attributes": {}
+    },
+    "wall_f_82_wall_f_85": {
+        "source": "wall_f_82",
+        "target": "wall_f_85",
+        "attributes": {}
+    },
+    "wall_f_82_wall_f_111": {
+        "source": "wall_f_82",
+        "target": "wall_f_111",
+        "attributes": {}
+    },
+    "wall_f_82_face_f_109": {
+        "source": "wall_f_82",
+        "target": "face_f_109",
+        "attributes": {}
+    },
+    "wall_f_82_face_n347": {
+        "source": "wall_f_82",
+        "target": "face_n347",
+        "attributes": {}
+    },
+    "wall_f_82_sky_n347": {
+        "source": "wall_f_82",
+        "target": "sky_n347",
+        "attributes": {}
+    },
+    "wall_f_115_face_f_110": {
+        "source": "wall_f_115",
+        "target": "face_f_110",
+        "attributes": {}
+    },
+    "wall_f_115_wall_n240": {
+        "source": "wall_f_115",
+        "target": "wall_n240",
+        "attributes": {}
+    },
+    "wall_f_115_wall_f_116": {
+        "source": "wall_f_115",
+        "target": "wall_f_116",
+        "attributes": {}
+    },
+    "wall_f_115_wall_f_137": {
+        "source": "wall_f_115",
+        "target": "wall_f_137",
+        "attributes": {}
+    },
+    "wall_f_115_face_f_132": {
+        "source": "wall_f_115",
+        "target": "face_f_132",
+        "attributes": {}
+    },
+    "wall_f_45_face_f_39": {
+        "source": "wall_f_45",
+        "target": "face_f_39",
+        "attributes": {}
+    },
+    "wall_f_45_wall_f_44": {
+        "source": "wall_f_45",
+        "target": "wall_f_44",
+        "attributes": {}
+    },
+    "wall_f_45_wall_f_58": {
+        "source": "wall_f_45",
+        "target": "wall_f_58",
+        "attributes": {}
+    },
+    "wall_f_45_face_f_52": {
+        "source": "wall_f_45",
+        "target": "face_f_52",
+        "attributes": {}
+    },
+    "wall_f_45_wall_f_46": {
+        "source": "wall_f_45",
+        "target": "wall_f_46",
+        "attributes": {}
+    },
+    "wall_n289_gls_n289": {
+        "source": "wall_n289",
+        "target": "gls_n289",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_n289_wall_f_31": {
+        "source": "wall_n289",
+        "target": "wall_f_31",
+        "attributes": {}
+    },
+    "wall_n289_wall_f_37": {
+        "source": "wall_n289",
+        "target": "wall_f_37",
+        "attributes": {}
+    },
+    "wall_n289_wall_n290": {
+        "source": "wall_n289",
+        "target": "wall_n290",
+        "attributes": {}
+    },
+    "wall_n289_face_n309": {
+        "source": "wall_n289",
+        "target": "face_n309",
+        "attributes": {}
+    },
+    "wall_n289_face_n310": {
+        "source": "wall_n289",
+        "target": "face_n310",
+        "attributes": {}
+    },
+    "wall_n289_face_n315": {
+        "source": "wall_n289",
+        "target": "face_n315",
+        "attributes": {}
+    },
+    "wall_n289_face_n316": {
+        "source": "wall_n289",
+        "target": "face_n316",
+        "attributes": {}
+    },
+    "wall_n289_face_n321": {
+        "source": "wall_n289",
+        "target": "face_n321",
+        "attributes": {}
+    },
+    "wall_n289_face_n322": {
+        "source": "wall_n289",
+        "target": "face_n322",
+        "attributes": {}
+    },
+    "wall_n289_face_n328": {
+        "source": "wall_n289",
+        "target": "face_n328",
+        "attributes": {}
+    },
+    "wall_n289_face_n329": {
+        "source": "wall_n289",
+        "target": "face_n329",
+        "attributes": {}
+    },
+    "wall_f_9_gls_g_9": {
+        "source": "wall_f_9",
+        "target": "gls_g_9",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_9_wall_f_8": {
+        "source": "wall_f_9",
+        "target": "wall_f_8",
+        "attributes": {}
+    },
+    "wall_f_9_wall_f_34": {
+        "source": "wall_f_9",
+        "target": "wall_f_34",
+        "attributes": {}
+    },
+    "wall_f_9_face_n305": {
+        "source": "wall_f_9",
+        "target": "face_n305",
+        "attributes": {}
+    },
+    "wall_f_9_face_n311": {
+        "source": "wall_f_9",
+        "target": "face_n311",
+        "attributes": {}
+    },
+    "wall_f_9_face_n299": {
+        "source": "wall_f_9",
+        "target": "face_n299",
+        "attributes": {}
+    },
+    "wall_f_9_wall_f_10": {
+        "source": "wall_f_9",
+        "target": "wall_f_10",
+        "attributes": {}
+    },
+    "wall_f_9_wall_n285": {
+        "source": "wall_f_9",
+        "target": "wall_n285",
+        "attributes": {}
+    },
+    "wall_f_83_face_f_80": {
+        "source": "wall_f_83",
+        "target": "face_f_80",
+        "attributes": {}
+    },
+    "wall_f_83_wall_f_67": {
+        "source": "wall_f_83",
+        "target": "wall_f_67",
+        "attributes": {}
+    },
+    "wall_f_83_wall_f_68": {
+        "source": "wall_f_83",
+        "target": "wall_f_68",
+        "attributes": {}
+    },
+    "wall_f_83_wall_f_82": {
+        "source": "wall_f_83",
+        "target": "wall_f_82",
+        "attributes": {}
+    },
+    "wall_f_83_wall_f_112": {
+        "source": "wall_f_83",
+        "target": "wall_f_112",
+        "attributes": {}
+    },
+    "wall_f_83_face_f_109": {
+        "source": "wall_f_83",
+        "target": "face_f_109",
+        "attributes": {}
+    },
+    "wall_f_83_face_n344": {
+        "source": "wall_f_83",
+        "target": "face_n344",
+        "attributes": {}
+    },
+    "wall_f_83_sky_n344": {
+        "source": "wall_f_83",
+        "target": "sky_n344",
+        "attributes": {}
+    },
+    "wall_f_83_wall_f_84": {
+        "source": "wall_f_83",
+        "target": "wall_f_84",
+        "attributes": {}
+    },
+    "wall_f_116_face_f_110": {
+        "source": "wall_f_116",
+        "target": "face_f_110",
+        "attributes": {}
+    },
+    "wall_f_116_wall_f_115": {
+        "source": "wall_f_116",
+        "target": "wall_f_115",
+        "attributes": {}
+    },
+    "wall_f_116_wall_f_117": {
+        "source": "wall_f_116",
+        "target": "wall_f_117",
+        "attributes": {}
+    },
+    "wall_f_116_wall_f_138": {
+        "source": "wall_f_116",
+        "target": "wall_f_138",
+        "attributes": {}
+    },
+    "wall_f_116_face_f_132": {
+        "source": "wall_f_116",
+        "target": "face_f_132",
+        "attributes": {}
+    },
+    "wall_f_46_face_f_39": {
+        "source": "wall_f_46",
+        "target": "face_f_39",
+        "attributes": {}
+    },
+    "wall_f_46_wall_f_45": {
+        "source": "wall_f_46",
+        "target": "wall_f_45",
+        "attributes": {}
+    },
+    "wall_f_46_wall_f_59": {
+        "source": "wall_f_46",
+        "target": "wall_f_59",
+        "attributes": {}
+    },
+    "wall_f_46_face_f_52": {
+        "source": "wall_f_46",
+        "target": "face_f_52",
+        "attributes": {}
+    },
+    "wall_n290_gls_n290": {
+        "source": "wall_n290",
+        "target": "gls_n290",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_n290_wall_f_31": {
+        "source": "wall_n290",
+        "target": "wall_f_31",
+        "attributes": {}
+    },
+    "wall_n290_wall_f_36": {
+        "source": "wall_n290",
+        "target": "wall_f_36",
+        "attributes": {}
+    },
+    "wall_n290_wall_f_40": {
+        "source": "wall_n290",
+        "target": "wall_f_40",
+        "attributes": {}
+    },
+    "wall_n290_wall_f_43": {
+        "source": "wall_n290",
+        "target": "wall_f_43",
+        "attributes": {}
+    },
+    "wall_n290_wall_n289": {
+        "source": "wall_n290",
+        "target": "wall_n289",
+        "attributes": {}
+    },
+    "wall_n290_face_n307": {
+        "source": "wall_n290",
+        "target": "face_n307",
+        "attributes": {}
+    },
+    "wall_n290_face_n309": {
+        "source": "wall_n290",
+        "target": "face_n309",
+        "attributes": {}
+    },
+    "wall_n290_face_n313": {
+        "source": "wall_n290",
+        "target": "face_n313",
+        "attributes": {}
+    },
+    "wall_n290_face_n315": {
+        "source": "wall_n290",
+        "target": "face_n315",
+        "attributes": {}
+    },
+    "wall_n290_face_n319": {
+        "source": "wall_n290",
+        "target": "face_n319",
+        "attributes": {}
+    },
+    "wall_n290_face_n321": {
+        "source": "wall_n290",
+        "target": "face_n321",
+        "attributes": {}
+    },
+    "wall_n290_face_n326": {
+        "source": "wall_n290",
+        "target": "face_n326",
+        "attributes": {}
+    },
+    "wall_n290_face_n328": {
+        "source": "wall_n290",
+        "target": "face_n328",
+        "attributes": {}
+    },
+    "wall_f_10_wall_n285": {
+        "source": "wall_f_10",
+        "target": "wall_n285",
+        "attributes": {}
+    },
+    "wall_f_10_wall_f_35": {
+        "source": "wall_f_10",
+        "target": "wall_f_35",
+        "attributes": {}
+    },
+    "wall_f_10_wall_f_11": {
+        "source": "wall_f_10",
+        "target": "wall_f_11",
+        "attributes": {}
+    },
+    "wall_f_10_wall_n247": {
+        "source": "wall_f_10",
+        "target": "wall_n247",
+        "attributes": {}
+    },
+    "wall_f_10_wall_n249": {
+        "source": "wall_f_10",
+        "target": "wall_n249",
+        "attributes": {}
+    },
+    "wall_f_84_face_f_50": {
+        "source": "wall_f_84",
+        "target": "face_f_50",
+        "attributes": {}
+    },
+    "wall_f_84_face_f_80": {
+        "source": "wall_f_84",
+        "target": "face_f_80",
+        "attributes": {}
+    },
+    "wall_f_84_wall_f_83": {
+        "source": "wall_f_84",
+        "target": "wall_f_83",
+        "attributes": {}
+    },
+    "wall_f_84_wall_f_85": {
+        "source": "wall_f_84",
+        "target": "wall_f_85",
+        "attributes": {}
+    },
+    "wall_f_84_wall_f_113": {
+        "source": "wall_f_84",
+        "target": "wall_f_113",
+        "attributes": {}
+    },
+    "wall_f_84_face_f_109": {
+        "source": "wall_f_84",
+        "target": "face_f_109",
+        "attributes": {}
+    },
+    "wall_f_84_face_n343": {
+        "source": "wall_f_84",
+        "target": "face_n343",
+        "attributes": {}
+    },
+    "wall_f_84_sky_n343": {
+        "source": "wall_f_84",
+        "target": "sky_n343",
+        "attributes": {}
+    },
+    "wall_f_117_face_f_110": {
+        "source": "wall_f_117",
+        "target": "face_f_110",
+        "attributes": {}
+    },
+    "wall_f_117_wall_f_116": {
+        "source": "wall_f_117",
+        "target": "wall_f_116",
+        "attributes": {}
+    },
+    "wall_f_117_wall_f_139": {
+        "source": "wall_f_117",
+        "target": "wall_f_139",
+        "attributes": {}
+    },
+    "wall_f_117_face_f_132": {
+        "source": "wall_f_117",
+        "target": "face_f_132",
+        "attributes": {}
+    },
+    "wall_n291_gls_n291": {
+        "source": "wall_n291",
+        "target": "gls_n291",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_n291_wall_n292": {
+        "source": "wall_n291",
+        "target": "wall_n292",
+        "attributes": {}
+    },
+    "wall_n291_wall_n293": {
+        "source": "wall_n291",
+        "target": "wall_n293",
+        "attributes": {}
+    },
+    "wall_n291_face_n342": {
+        "source": "wall_n291",
+        "target": "face_n342",
+        "attributes": {}
+    },
+    "wall_n291_sky_n342": {
+        "source": "wall_n291",
+        "target": "sky_n342",
+        "attributes": {}
+    },
+    "wall_f_11_gls_g_7": {
+        "source": "wall_f_11",
+        "target": "gls_g_7",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_11_wall_n287": {
+        "source": "wall_f_11",
+        "target": "wall_n287",
+        "attributes": {}
+    },
+    "wall_f_11_wall_n247": {
+        "source": "wall_f_11",
+        "target": "wall_n247",
+        "attributes": {}
+    },
+    "wall_f_11_wall_n249": {
+        "source": "wall_f_11",
+        "target": "wall_n249",
+        "attributes": {}
+    },
+    "wall_f_11_face_n301": {
+        "source": "wall_f_11",
+        "target": "face_n301",
+        "attributes": {}
+    },
+    "wall_f_11_wall_f_36": {
+        "source": "wall_f_11",
+        "target": "wall_f_36",
+        "attributes": {}
+    },
+    "wall_f_11_face_n307": {
+        "source": "wall_f_11",
+        "target": "face_n307",
+        "attributes": {}
+    },
+    "wall_f_11_face_n313": {
+        "source": "wall_f_11",
+        "target": "face_n313",
+        "attributes": {}
+    },
+    "wall_f_85_face_f_50": {
+        "source": "wall_f_85",
+        "target": "face_f_50",
+        "attributes": {}
+    },
+    "wall_f_85_face_f_80": {
+        "source": "wall_f_85",
+        "target": "face_f_80",
+        "attributes": {}
+    },
+    "wall_f_85_wall_f_82": {
+        "source": "wall_f_85",
+        "target": "wall_f_82",
+        "attributes": {}
+    },
+    "wall_f_85_wall_f_84": {
+        "source": "wall_f_85",
+        "target": "wall_f_84",
+        "attributes": {}
+    },
+    "wall_f_85_wall_f_114": {
+        "source": "wall_f_85",
+        "target": "wall_f_114",
+        "attributes": {}
+    },
+    "wall_f_85_face_f_109": {
+        "source": "wall_f_85",
+        "target": "face_f_109",
+        "attributes": {}
+    },
+    "wall_f_85_face_n345": {
+        "source": "wall_f_85",
+        "target": "face_n345",
+        "attributes": {}
+    },
+    "wall_f_85_sky_n345": {
+        "source": "wall_f_85",
+        "target": "sky_n345",
+        "attributes": {}
+    },
+    "wall_f_53_face_f_51": {
+        "source": "wall_f_53",
+        "target": "face_f_51",
+        "attributes": {}
+    },
+    "wall_f_53_face_n322": {
+        "source": "wall_f_53",
+        "target": "face_n322",
+        "attributes": {}
+    },
+    "wall_f_53_face_n329": {
+        "source": "wall_f_53",
+        "target": "face_n329",
+        "attributes": {}
+    },
+    "wall_f_53_wall_f_82": {
+        "source": "wall_f_53",
+        "target": "wall_f_82",
+        "attributes": {}
+    },
+    "wall_f_53_face_f_50": {
+        "source": "wall_f_53",
+        "target": "face_f_50",
+        "attributes": {}
+    },
+    "wall_f_53_face_f_80": {
+        "source": "wall_f_53",
+        "target": "face_f_80",
+        "attributes": {}
+    },
+    "wall_f_53_wall_f_54": {
+        "source": "wall_f_53",
+        "target": "wall_f_54",
+        "attributes": {}
+    },
+    "wall_f_53_wall_f_56": {
+        "source": "wall_f_53",
+        "target": "wall_f_56",
+        "attributes": {}
+    },
+    "wall_n292_gls_n292": {
+        "source": "wall_n292",
+        "target": "gls_n292",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_n292_wall_f_104": {
+        "source": "wall_n292",
+        "target": "wall_f_104",
+        "attributes": {}
+    },
+    "wall_n292_wall_f_105": {
+        "source": "wall_n292",
+        "target": "wall_f_105",
+        "attributes": {}
+    },
+    "wall_n292_wall_n293": {
+        "source": "wall_n292",
+        "target": "wall_n293",
+        "attributes": {}
+    },
+    "wall_n292_face_n342": {
+        "source": "wall_n292",
+        "target": "face_n342",
+        "attributes": {}
+    },
+    "wall_n292_sky_n342": {
+        "source": "wall_n292",
+        "target": "sky_n342",
+        "attributes": {}
+    },
+    "wall_f_160_face_f_159": {
+        "source": "wall_f_160",
+        "target": "face_f_159",
+        "attributes": {}
+    },
+    "wall_f_160_wall_f_161": {
+        "source": "wall_f_160",
+        "target": "wall_f_161",
+        "attributes": {}
+    },
+    "wall_f_160_wall_n246": {
+        "source": "wall_f_160",
+        "target": "wall_n246",
+        "attributes": {}
+    },
+    "wall_f_86_face_f_81": {
+        "source": "wall_f_86",
+        "target": "face_f_81",
+        "attributes": {}
+    },
+    "wall_f_86_wall_f_87": {
+        "source": "wall_f_86",
+        "target": "wall_f_87",
+        "attributes": {}
+    },
+    "wall_f_86_wall_f_115": {
+        "source": "wall_f_86",
+        "target": "wall_f_115",
+        "attributes": {}
+    },
+    "wall_f_86_face_f_110": {
+        "source": "wall_f_86",
+        "target": "face_f_110",
+        "attributes": {}
+    },
+    "wall_f_86_wall_n238": {
+        "source": "wall_f_86",
+        "target": "wall_n238",
+        "attributes": {}
+    },
+    "wall_f_12_gls_g_5": {
+        "source": "wall_f_12",
+        "target": "gls_g_5",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_12_wall_n286": {
+        "source": "wall_f_12",
+        "target": "wall_n286",
+        "attributes": {}
+    },
+    "wall_f_12_wall_f_15": {
+        "source": "wall_f_12",
+        "target": "wall_f_15",
+        "attributes": {}
+    },
+    "wall_f_12_wall_f_16": {
+        "source": "wall_f_12",
+        "target": "wall_f_16",
+        "attributes": {}
+    },
+    "wall_f_12_face_n304": {
+        "source": "wall_f_12",
+        "target": "face_n304",
+        "attributes": {}
+    },
+    "wall_f_12_wall_f_37": {
+        "source": "wall_f_12",
+        "target": "wall_f_37",
+        "attributes": {}
+    },
+    "wall_f_12_face_n310": {
+        "source": "wall_f_12",
+        "target": "face_n310",
+        "attributes": {}
+    },
+    "wall_f_12_face_n316": {
+        "source": "wall_f_12",
+        "target": "face_n316",
+        "attributes": {}
+    },
+    "wall_f_54_face_f_51": {
+        "source": "wall_f_54",
+        "target": "face_f_51",
+        "attributes": {}
+    },
+    "wall_f_54_wall_f_53": {
+        "source": "wall_f_54",
+        "target": "wall_f_53",
+        "attributes": {}
+    },
+    "wall_f_54_wall_f_55": {
+        "source": "wall_f_54",
+        "target": "wall_f_55",
+        "attributes": {}
+    },
+    "wall_f_54_wall_f_83": {
+        "source": "wall_f_54",
+        "target": "wall_f_83",
+        "attributes": {}
+    },
+    "wall_f_54_face_f_80": {
+        "source": "wall_f_54",
+        "target": "face_f_80",
+        "attributes": {}
+    },
+    "wall_n293_gls_n293": {
+        "source": "wall_n293",
+        "target": "gls_n293",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_n293_wall_f_113": {
+        "source": "wall_n293",
+        "target": "wall_f_113",
+        "attributes": {}
+    },
+    "wall_n293_wall_f_114": {
+        "source": "wall_n293",
+        "target": "wall_f_114",
+        "attributes": {}
+    },
+    "wall_n293_wall_n273": {
+        "source": "wall_n293",
+        "target": "wall_n273",
+        "attributes": {}
+    },
+    "wall_n293_wall_n281": {
+        "source": "wall_n293",
+        "target": "wall_n281",
+        "attributes": {}
+    },
+    "wall_n293_wall_n283": {
+        "source": "wall_n293",
+        "target": "wall_n283",
+        "attributes": {}
+    },
+    "wall_n293_wall_n291": {
+        "source": "wall_n293",
+        "target": "wall_n291",
+        "attributes": {}
+    },
+    "wall_n293_wall_n292": {
+        "source": "wall_n293",
+        "target": "wall_n292",
+        "attributes": {}
+    },
+    "wall_n293_face_n343": {
+        "source": "wall_n293",
+        "target": "face_n343",
+        "attributes": {}
+    },
+    "wall_n293_sky_n343": {
+        "source": "wall_n293",
+        "target": "sky_n343",
+        "attributes": {}
+    },
+    "wall_f_15_wall_f_16": {
+        "source": "wall_f_15",
+        "target": "wall_f_16",
+        "attributes": {}
+    },
+    "wall_f_15_wall_f_40": {
+        "source": "wall_f_15",
+        "target": "wall_f_40",
+        "attributes": {}
+    },
+    "wall_f_15_face_f_38": {
+        "source": "wall_f_15",
+        "target": "face_f_38",
+        "attributes": {}
+    },
+    "wall_f_15_face_n310": {
+        "source": "wall_f_15",
+        "target": "face_n310",
+        "attributes": {}
+    },
+    "wall_f_15_face_n316": {
+        "source": "wall_f_15",
+        "target": "face_n316",
+        "attributes": {}
+    },
+    "wall_f_15_face_f_13": {
+        "source": "wall_f_15",
+        "target": "face_f_13",
+        "attributes": {}
+    },
+    "wall_f_15_face_n304": {
+        "source": "wall_f_15",
+        "target": "face_n304",
+        "attributes": {}
+    },
+    "wall_f_15_wall_f_18": {
+        "source": "wall_f_15",
+        "target": "wall_f_18",
+        "attributes": {}
+    },
+    "wall_f_15_wall_n286": {
+        "source": "wall_f_15",
+        "target": "wall_n286",
+        "attributes": {}
+    },
+    "wall_f_15_wall_n287": {
+        "source": "wall_f_15",
+        "target": "wall_n287",
+        "attributes": {}
+    },
+    "wall_f_87_face_f_81": {
+        "source": "wall_f_87",
+        "target": "face_f_81",
+        "attributes": {}
+    },
+    "wall_f_87_wall_f_78": {
+        "source": "wall_f_87",
+        "target": "wall_f_78",
+        "attributes": {}
+    },
+    "wall_f_87_wall_f_86": {
+        "source": "wall_f_87",
+        "target": "wall_f_86",
+        "attributes": {}
+    },
+    "wall_f_87_wall_f_88": {
+        "source": "wall_f_87",
+        "target": "wall_f_88",
+        "attributes": {}
+    },
+    "wall_f_87_wall_f_116": {
+        "source": "wall_f_87",
+        "target": "wall_f_116",
+        "attributes": {}
+    },
+    "wall_f_87_face_f_110": {
+        "source": "wall_f_87",
+        "target": "face_f_110",
+        "attributes": {}
+    },
+    "wall_f_161_face_f_159": {
+        "source": "wall_f_161",
+        "target": "face_f_159",
+        "attributes": {}
+    },
+    "wall_f_161_wall_f_160": {
+        "source": "wall_f_161",
+        "target": "wall_f_160",
+        "attributes": {}
+    },
+    "wall_f_161_face_n340": {
+        "source": "wall_f_161",
+        "target": "face_n340",
+        "attributes": {}
+    },
+    "wall_f_161_wall_f_162": {
+        "source": "wall_f_161",
+        "target": "wall_f_162",
+        "attributes": {}
+    },
+    "wall_f_55_face_f_51": {
+        "source": "wall_f_55",
+        "target": "face_f_51",
+        "attributes": {}
+    },
+    "wall_f_55_face_n317": {
+        "source": "wall_f_55",
+        "target": "face_n317",
+        "attributes": {}
+    },
+    "wall_f_55_face_n324": {
+        "source": "wall_f_55",
+        "target": "face_n324",
+        "attributes": {}
+    },
+    "wall_f_55_wall_f_54": {
+        "source": "wall_f_55",
+        "target": "wall_f_54",
+        "attributes": {}
+    },
+    "wall_f_55_wall_f_84": {
+        "source": "wall_f_55",
+        "target": "wall_f_84",
+        "attributes": {}
+    },
+    "wall_f_55_face_f_50": {
+        "source": "wall_f_55",
+        "target": "face_f_50",
+        "attributes": {}
+    },
+    "wall_f_55_face_f_80": {
+        "source": "wall_f_55",
+        "target": "face_f_80",
+        "attributes": {}
+    },
+    "wall_f_55_wall_f_56": {
+        "source": "wall_f_55",
+        "target": "wall_f_56",
+        "attributes": {}
+    },
+    "wall_n294_gls_n294": {
+        "source": "wall_n294",
+        "target": "gls_n294",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_n294_wall_f_101": {
+        "source": "wall_n294",
+        "target": "wall_f_101",
+        "attributes": {}
+    },
+    "wall_n294_wall_f_102": {
+        "source": "wall_n294",
+        "target": "wall_f_102",
+        "attributes": {}
+    },
+    "wall_n294_wall_f_112": {
+        "source": "wall_n294",
+        "target": "wall_f_112",
+        "attributes": {}
+    },
+    "wall_n294_wall_f_113": {
+        "source": "wall_n294",
+        "target": "wall_f_113",
+        "attributes": {}
+    },
+    "wall_n294_wall_n280": {
+        "source": "wall_n294",
+        "target": "wall_n280",
+        "attributes": {}
+    },
+    "wall_n294_face_n344": {
+        "source": "wall_n294",
+        "target": "face_n344",
+        "attributes": {}
+    },
+    "wall_n294_sky_n344": {
+        "source": "wall_n294",
+        "target": "sky_n344",
+        "attributes": {}
+    },
+    "wall_f_16_wall_f_17": {
+        "source": "wall_f_16",
+        "target": "wall_f_17",
+        "attributes": {}
+    },
+    "wall_f_16_wall_f_12": {
+        "source": "wall_f_16",
+        "target": "wall_f_12",
+        "attributes": {}
+    },
+    "wall_f_16_wall_f_15": {
+        "source": "wall_f_16",
+        "target": "wall_f_15",
+        "attributes": {}
+    },
+    "wall_f_16_face_f_13": {
+        "source": "wall_f_16",
+        "target": "face_f_13",
+        "attributes": {}
+    },
+    "wall_f_16_wall_f_41": {
+        "source": "wall_f_16",
+        "target": "wall_f_41",
+        "attributes": {}
+    },
+    "wall_f_16_face_f_38": {
+        "source": "wall_f_16",
+        "target": "face_f_38",
+        "attributes": {}
+    },
+    "wall_f_88_face_f_81": {
+        "source": "wall_f_88",
+        "target": "face_f_81",
+        "attributes": {}
+    },
+    "wall_f_88_wall_f_87": {
+        "source": "wall_f_88",
+        "target": "wall_f_87",
+        "attributes": {}
+    },
+    "wall_f_88_wall_f_117": {
+        "source": "wall_f_88",
+        "target": "wall_f_117",
+        "attributes": {}
+    },
+    "wall_f_88_face_f_110": {
+        "source": "wall_f_88",
+        "target": "face_f_110",
+        "attributes": {}
+    },
+    "wall_f_162_face_f_159": {
+        "source": "wall_f_162",
+        "target": "face_f_159",
+        "attributes": {}
+    },
+    "wall_f_162_wall_f_161": {
+        "source": "wall_f_162",
+        "target": "wall_f_161",
+        "attributes": {}
+    },
+    "wall_f_56_face_f_51": {
+        "source": "wall_f_56",
+        "target": "face_f_51",
+        "attributes": {}
+    },
+    "wall_f_56_face_n319": {
+        "source": "wall_f_56",
+        "target": "face_n319",
+        "attributes": {}
+    },
+    "wall_f_56_face_n326": {
+        "source": "wall_f_56",
+        "target": "face_n326",
+        "attributes": {}
+    },
+    "wall_f_56_wall_f_53": {
+        "source": "wall_f_56",
+        "target": "wall_f_53",
+        "attributes": {}
+    },
+    "wall_f_56_wall_f_55": {
+        "source": "wall_f_56",
+        "target": "wall_f_55",
+        "attributes": {}
+    },
+    "wall_f_56_wall_f_85": {
+        "source": "wall_f_56",
+        "target": "wall_f_85",
+        "attributes": {}
+    },
+    "wall_f_56_face_f_50": {
+        "source": "wall_f_56",
+        "target": "face_f_50",
+        "attributes": {}
+    },
+    "wall_f_56_face_f_80": {
+        "source": "wall_f_56",
+        "target": "face_f_80",
+        "attributes": {}
+    },
+    "wall_n295_gls_n295": {
+        "source": "wall_n295",
+        "target": "gls_n295",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_n295_wall_f_97": {
+        "source": "wall_n295",
+        "target": "wall_f_97",
+        "attributes": {}
+    },
+    "wall_n295_wall_f_98": {
+        "source": "wall_n295",
+        "target": "wall_f_98",
+        "attributes": {}
+    },
+    "wall_n295_wall_n296": {
+        "source": "wall_n295",
+        "target": "wall_n296",
+        "attributes": {}
+    },
+    "wall_n295_face_n346": {
+        "source": "wall_n295",
+        "target": "face_n346",
+        "attributes": {}
+    },
+    "wall_n295_face_n347": {
+        "source": "wall_n295",
+        "target": "face_n347",
+        "attributes": {}
+    },
+    "wall_n295_sky_n346": {
+        "source": "wall_n295",
+        "target": "sky_n346",
+        "attributes": {}
+    },
+    "wall_n295_sky_n347": {
+        "source": "wall_n295",
+        "target": "sky_n347",
+        "attributes": {}
+    },
+    "wall_n295_wall_n297": {
+        "source": "wall_n295",
+        "target": "wall_n297",
+        "attributes": {}
+    },
+    "wall_n295_face_n332": {
+        "source": "wall_n295",
+        "target": "face_n332",
+        "attributes": {}
+    },
+    "wall_n295_face_n333": {
+        "source": "wall_n295",
+        "target": "face_n333",
+        "attributes": {}
+    },
+    "wall_f_17_wall_f_7": {
+        "source": "wall_f_17",
+        "target": "wall_f_7",
+        "attributes": {}
+    },
+    "wall_f_17_wall_f_16": {
+        "source": "wall_f_17",
+        "target": "wall_f_16",
+        "attributes": {}
+    },
+    "wall_f_17_wall_f_18": {
+        "source": "wall_f_17",
+        "target": "wall_f_18",
+        "attributes": {}
+    },
+    "wall_f_17_wall_n247": {
+        "source": "wall_f_17",
+        "target": "wall_n247",
+        "attributes": {}
+    },
+    "wall_f_17_wall_n285": {
+        "source": "wall_f_17",
+        "target": "wall_n285",
+        "attributes": {}
+    },
+    "wall_f_17_wall_f_42": {
+        "source": "wall_f_17",
+        "target": "wall_f_42",
+        "attributes": {}
+    },
+    "wall_f_17_face_f_38": {
+        "source": "wall_f_17",
+        "target": "face_f_38",
+        "attributes": {}
+    },
+    "wall_f_17_face_n305": {
+        "source": "wall_f_17",
+        "target": "face_n305",
+        "attributes": {}
+    },
+    "wall_f_17_face_n311": {
+        "source": "wall_f_17",
+        "target": "face_n311",
+        "attributes": {}
+    },
+    "wall_f_17_face_f_13": {
+        "source": "wall_f_17",
+        "target": "face_f_13",
+        "attributes": {}
+    },
+    "wall_f_17_face_n299": {
+        "source": "wall_f_17",
+        "target": "face_n299",
+        "attributes": {}
+    },
+    "wall_n250_wall_n252": {
+        "source": "wall_n250",
+        "target": "wall_n252",
+        "attributes": {}
+    },
+    "wall_n250_wall_n288": {
+        "source": "wall_n250",
+        "target": "wall_n288",
+        "attributes": {}
+    },
+    "wall_n250_wall_n251": {
+        "source": "wall_n250",
+        "target": "wall_n251",
+        "attributes": {}
+    },
+    "wall_n250_face_n307": {
+        "source": "wall_n250",
+        "target": "face_n307",
+        "attributes": {}
+    },
+    "wall_n250_face_n313": {
+        "source": "wall_n250",
+        "target": "face_n313",
+        "attributes": {}
+    },
+    "wall_n250_face_n319": {
+        "source": "wall_n250",
+        "target": "face_n319",
+        "attributes": {}
+    },
+    "wall_n250_face_n326": {
+        "source": "wall_n250",
+        "target": "face_n326",
+        "attributes": {}
+    },
+    "wall_f_57_face_f_52": {
+        "source": "wall_f_57",
+        "target": "face_f_52",
+        "attributes": {}
+    },
+    "wall_f_57_wall_f_60": {
+        "source": "wall_f_57",
+        "target": "wall_f_60",
+        "attributes": {}
+    },
+    "wall_f_57_wall_n278": {
+        "source": "wall_f_57",
+        "target": "wall_n278",
+        "attributes": {}
+    },
+    "wall_f_57_wall_f_86": {
+        "source": "wall_f_57",
+        "target": "wall_f_86",
+        "attributes": {}
+    },
+    "wall_f_57_face_f_81": {
+        "source": "wall_f_57",
+        "target": "face_f_81",
+        "attributes": {}
+    },
+    "wall_f_57_wall_f_58": {
+        "source": "wall_f_57",
+        "target": "wall_f_58",
+        "attributes": {}
+    },
+    "wall_n296_gls_n296": {
+        "source": "wall_n296",
+        "target": "gls_n296",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_n296_wall_f_97": {
+        "source": "wall_n296",
+        "target": "wall_f_97",
+        "attributes": {}
+    },
+    "wall_n296_wall_f_108": {
+        "source": "wall_n296",
+        "target": "wall_f_108",
+        "attributes": {}
+    },
+    "wall_n296_wall_f_111": {
+        "source": "wall_n296",
+        "target": "wall_f_111",
+        "attributes": {}
+    },
+    "wall_n296_wall_f_114": {
+        "source": "wall_n296",
+        "target": "wall_f_114",
+        "attributes": {}
+    },
+    "wall_n296_wall_n295": {
+        "source": "wall_n296",
+        "target": "wall_n295",
+        "attributes": {}
+    },
+    "wall_n296_wall_n298": {
+        "source": "wall_n296",
+        "target": "wall_n298",
+        "attributes": {}
+    },
+    "wall_n296_face_n330": {
+        "source": "wall_n296",
+        "target": "face_n330",
+        "attributes": {}
+    },
+    "wall_n296_face_n332": {
+        "source": "wall_n296",
+        "target": "face_n332",
+        "attributes": {}
+    },
+    "wall_n296_face_n345": {
+        "source": "wall_n296",
+        "target": "face_n345",
+        "attributes": {}
+    },
+    "wall_n296_face_n346": {
+        "source": "wall_n296",
+        "target": "face_n346",
+        "attributes": {}
+    },
+    "wall_n296_sky_n345": {
+        "source": "wall_n296",
+        "target": "sky_n345",
+        "attributes": {}
+    },
+    "wall_n296_sky_n346": {
+        "source": "wall_n296",
+        "target": "sky_n346",
+        "attributes": {}
+    },
+    "wall_f_18_wall_n286": {
+        "source": "wall_f_18",
+        "target": "wall_n286",
+        "attributes": {}
+    },
+    "wall_f_18_wall_n287": {
+        "source": "wall_f_18",
+        "target": "wall_n287",
+        "attributes": {}
+    },
+    "wall_f_18_wall_n247": {
+        "source": "wall_f_18",
+        "target": "wall_n247",
+        "attributes": {}
+    },
+    "wall_f_18_wall_n285": {
+        "source": "wall_f_18",
+        "target": "wall_n285",
+        "attributes": {}
+    },
+    "wall_f_18_face_f_13": {
+        "source": "wall_f_18",
+        "target": "face_f_13",
+        "attributes": {}
+    },
+    "wall_f_18_face_n301": {
+        "source": "wall_f_18",
+        "target": "face_n301",
+        "attributes": {}
+    },
+    "wall_f_18_wall_f_43": {
+        "source": "wall_f_18",
+        "target": "wall_f_43",
+        "attributes": {}
+    },
+    "wall_f_18_face_f_38": {
+        "source": "wall_f_18",
+        "target": "face_f_38",
+        "attributes": {}
+    },
+    "wall_f_18_face_n307": {
+        "source": "wall_f_18",
+        "target": "face_n307",
+        "attributes": {}
+    },
+    "wall_f_18_face_n313": {
+        "source": "wall_f_18",
+        "target": "face_n313",
+        "attributes": {}
+    },
+    "wall_f_127_gls_g_62": {
+        "source": "wall_f_127",
+        "target": "gls_g_62",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_127_face_n330": {
+        "source": "wall_f_127",
+        "target": "face_n330",
+        "attributes": {}
+    },
+    "wall_f_127_wall_f_128": {
+        "source": "wall_f_127",
+        "target": "wall_f_128",
+        "attributes": {}
+    },
+    "wall_f_127_wall_n298": {
+        "source": "wall_f_127",
+        "target": "wall_n298",
+        "attributes": {}
+    },
+    "wall_f_127_wall_f_129": {
+        "source": "wall_f_127",
+        "target": "wall_f_129",
+        "attributes": {}
+    },
+    "wall_f_127_wall_n284": {
+        "source": "wall_f_127",
+        "target": "wall_n284",
+        "attributes": {}
+    },
+    "wall_f_127_face_n336": {
+        "source": "wall_f_127",
+        "target": "face_n336",
+        "attributes": {}
+    },
+    "wall_f_58_face_f_52": {
+        "source": "wall_f_58",
+        "target": "face_f_52",
+        "attributes": {}
+    },
+    "wall_f_58_wall_f_57": {
+        "source": "wall_f_58",
+        "target": "wall_f_57",
+        "attributes": {}
+    },
+    "wall_f_58_wall_f_59": {
+        "source": "wall_f_58",
+        "target": "wall_f_59",
+        "attributes": {}
+    },
+    "wall_f_58_wall_f_87": {
+        "source": "wall_f_58",
+        "target": "wall_f_87",
+        "attributes": {}
+    },
+    "wall_f_58_face_f_81": {
+        "source": "wall_f_58",
+        "target": "face_f_81",
+        "attributes": {}
+    },
+    "wall_n297_gls_n297": {
+        "source": "wall_n297",
+        "target": "gls_n297",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_n297_wall_f_128": {
+        "source": "wall_n297",
+        "target": "wall_f_128",
+        "attributes": {}
+    },
+    "wall_n297_wall_f_130": {
+        "source": "wall_n297",
+        "target": "wall_f_130",
+        "attributes": {}
+    },
+    "wall_n297_wall_n298": {
+        "source": "wall_n297",
+        "target": "wall_n298",
+        "attributes": {}
+    },
+    "wall_n297_face_n332": {
+        "source": "wall_n297",
+        "target": "face_n332",
+        "attributes": {}
+    },
+    "wall_n297_face_n333": {
+        "source": "wall_n297",
+        "target": "face_n333",
+        "attributes": {}
+    },
+    "wall_n297_face_n338": {
+        "source": "wall_n297",
+        "target": "face_n338",
+        "attributes": {}
+    },
+    "wall_n297_face_n339": {
+        "source": "wall_n297",
+        "target": "face_n339",
+        "attributes": {}
+    },
+    "wall_f_19_face_f_14": {
+        "source": "wall_f_19",
+        "target": "face_f_14",
+        "attributes": {}
+    },
+    "wall_f_19_wall_n234": {
+        "source": "wall_f_19",
+        "target": "wall_n234",
+        "attributes": {}
+    },
+    "wall_f_19_wall_f_20": {
+        "source": "wall_f_19",
+        "target": "wall_f_20",
+        "attributes": {}
+    },
+    "wall_f_19_wall_f_44": {
+        "source": "wall_f_19",
+        "target": "wall_f_44",
+        "attributes": {}
+    },
+    "wall_f_19_face_f_39": {
+        "source": "wall_f_19",
+        "target": "face_f_39",
+        "attributes": {}
+    },
+    "wall_f_128_gls_g_61": {
+        "source": "wall_f_128",
+        "target": "gls_g_61",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_128_face_n332": {
+        "source": "wall_f_128",
+        "target": "face_n332",
+        "attributes": {}
+    },
+    "wall_f_128_wall_n298": {
+        "source": "wall_f_128",
+        "target": "wall_n298",
+        "attributes": {}
+    },
+    "wall_f_128_face_n338": {
+        "source": "wall_f_128",
+        "target": "face_n338",
+        "attributes": {}
+    },
+    "wall_f_128_wall_f_130": {
+        "source": "wall_f_128",
+        "target": "wall_f_130",
+        "attributes": {}
+    },
+    "wall_f_128_wall_n297": {
+        "source": "wall_f_128",
+        "target": "wall_n297",
+        "attributes": {}
+    },
+    "wall_f_59_face_f_52": {
+        "source": "wall_f_59",
+        "target": "face_f_52",
+        "attributes": {}
+    },
+    "wall_f_59_wall_f_58": {
+        "source": "wall_f_59",
+        "target": "wall_f_58",
+        "attributes": {}
+    },
+    "wall_f_59_wall_f_88": {
+        "source": "wall_f_59",
+        "target": "wall_f_88",
+        "attributes": {}
+    },
+    "wall_f_59_face_f_81": {
+        "source": "wall_f_59",
+        "target": "face_f_81",
+        "attributes": {}
+    },
+    "wall_f_59_wall_f_60": {
+        "source": "wall_f_59",
+        "target": "wall_f_60",
+        "attributes": {}
+    },
+    "wall_n298_gls_n298": {
+        "source": "wall_n298",
+        "target": "gls_n298",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_n298_wall_f_127": {
+        "source": "wall_n298",
+        "target": "wall_f_127",
+        "attributes": {}
+    },
+    "wall_n298_wall_f_128": {
+        "source": "wall_n298",
+        "target": "wall_f_128",
+        "attributes": {}
+    },
+    "wall_n298_wall_f_133": {
+        "source": "wall_n298",
+        "target": "wall_f_133",
+        "attributes": {}
+    },
+    "wall_n298_wall_f_136": {
+        "source": "wall_n298",
+        "target": "wall_f_136",
+        "attributes": {}
+    },
+    "wall_n298_wall_n297": {
+        "source": "wall_n298",
+        "target": "wall_n297",
+        "attributes": {}
+    },
+    "wall_n298_face_n330": {
+        "source": "wall_n298",
+        "target": "face_n330",
+        "attributes": {}
+    },
+    "wall_n298_face_n332": {
+        "source": "wall_n298",
+        "target": "face_n332",
+        "attributes": {}
+    },
+    "wall_n298_face_n336": {
+        "source": "wall_n298",
+        "target": "face_n336",
+        "attributes": {}
+    },
+    "wall_n298_face_n338": {
+        "source": "wall_n298",
+        "target": "face_n338",
+        "attributes": {}
+    },
+    "wall_f_20_wall_f_19": {
+        "source": "wall_f_20",
+        "target": "wall_f_19",
+        "attributes": {}
+    },
+    "wall_f_20_wall_f_45": {
+        "source": "wall_f_20",
+        "target": "wall_f_45",
+        "attributes": {}
+    },
+    "wall_f_20_face_f_39": {
+        "source": "wall_f_20",
+        "target": "face_f_39",
+        "attributes": {}
+    },
+    "wall_f_20_face_f_14": {
+        "source": "wall_f_20",
+        "target": "face_f_14",
+        "attributes": {}
+    },
+    "wall_f_20_wall_f_21": {
+        "source": "wall_f_20",
+        "target": "wall_f_21",
+        "attributes": {}
+    },
+    "wall_f_129_gls_g_59": {
+        "source": "wall_f_129",
+        "target": "gls_g_59",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_129_wall_n284": {
+        "source": "wall_f_129",
+        "target": "wall_n284",
+        "attributes": {}
+    },
+    "wall_f_129_wall_n273": {
+        "source": "wall_f_129",
+        "target": "wall_n273",
+        "attributes": {}
+    },
+    "wall_f_129_face_n330": {
+        "source": "wall_f_129",
+        "target": "face_n330",
+        "attributes": {}
+    },
+    "wall_f_129_wall_f_135": {
+        "source": "wall_f_129",
+        "target": "wall_f_135",
+        "attributes": {}
+    },
+    "wall_f_129_wall_f_136": {
+        "source": "wall_f_129",
+        "target": "wall_f_136",
+        "attributes": {}
+    },
+    "wall_f_129_face_n336": {
+        "source": "wall_f_129",
+        "target": "face_n336",
+        "attributes": {}
+    },
+    "wall_f_41_face_f_38": {
+        "source": "wall_f_41",
+        "target": "face_f_38",
+        "attributes": {}
+    },
+    "wall_f_41_wall_f_42": {
+        "source": "wall_f_41",
+        "target": "wall_f_42",
+        "attributes": {}
+    },
+    "wall_f_41_wall_f_37": {
+        "source": "wall_f_41",
+        "target": "wall_f_37",
+        "attributes": {}
+    },
+    "wall_f_41_wall_f_40": {
+        "source": "wall_f_41",
+        "target": "wall_f_40",
+        "attributes": {}
+    },
+    "wall_f_41_wall_f_54": {
+        "source": "wall_f_41",
+        "target": "wall_f_54",
+        "attributes": {}
+    },
+    "wall_f_41_face_f_51": {
+        "source": "wall_f_41",
+        "target": "face_f_51",
+        "attributes": {}
+    },
+    "wall_f_21_wall_f_20": {
+        "source": "wall_f_21",
+        "target": "wall_f_20",
+        "attributes": {}
+    },
+    "wall_f_21_wall_f_46": {
+        "source": "wall_f_21",
+        "target": "wall_f_46",
+        "attributes": {}
+    },
+    "wall_f_21_face_f_39": {
+        "source": "wall_f_21",
+        "target": "face_f_39",
+        "attributes": {}
+    },
+    "wall_f_21_face_f_14": {
+        "source": "wall_f_21",
+        "target": "face_f_14",
+        "attributes": {}
+    },
+    "wall_f_130_gls_g_60": {
+        "source": "wall_f_130",
+        "target": "gls_g_60",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_130_face_n333": {
+        "source": "wall_f_130",
+        "target": "face_n333",
+        "attributes": {}
+    },
+    "wall_f_130_wall_n297": {
+        "source": "wall_f_130",
+        "target": "wall_n297",
+        "attributes": {}
+    },
+    "wall_f_130_wall_f_133": {
+        "source": "wall_f_130",
+        "target": "wall_f_133",
+        "attributes": {}
+    },
+    "wall_f_130_wall_f_134": {
+        "source": "wall_f_130",
+        "target": "wall_f_134",
+        "attributes": {}
+    },
+    "wall_f_130_face_n339": {
+        "source": "wall_f_130",
+        "target": "face_n339",
+        "attributes": {}
+    },
+    "wall_n233_wall_n235": {
+        "source": "wall_n233",
+        "target": "wall_n235",
+        "attributes": {}
+    },
+    "wall_n233_wall_n234": {
+        "source": "wall_n233",
+        "target": "wall_n234",
+        "attributes": {}
+    },
+    "wall_n247_wall_n249": {
+        "source": "wall_n247",
+        "target": "wall_n249",
+        "attributes": {}
+    },
+    "wall_n247_wall_n285": {
+        "source": "wall_n247",
+        "target": "wall_n285",
+        "attributes": {}
+    },
+    "wall_n247_wall_n250": {
+        "source": "wall_n247",
+        "target": "wall_n250",
+        "attributes": {}
+    },
+    "wall_n247_wall_n251": {
+        "source": "wall_n247",
+        "target": "wall_n251",
+        "attributes": {}
+    },
+    "wall_n247_face_n307": {
+        "source": "wall_n247",
+        "target": "face_n307",
+        "attributes": {}
+    },
+    "wall_n247_face_n313": {
+        "source": "wall_n247",
+        "target": "face_n313",
+        "attributes": {}
+    },
+    "wall_n247_face_n301": {
+        "source": "wall_n247",
+        "target": "face_n301",
+        "attributes": {}
+    },
+    "wall_f_97_gls_g_44": {
+        "source": "wall_f_97",
+        "target": "gls_g_44",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_97_wall_f_128": {
+        "source": "wall_f_97",
+        "target": "wall_f_128",
+        "attributes": {}
+    },
+    "wall_f_97_face_n332": {
+        "source": "wall_f_97",
+        "target": "face_n332",
+        "attributes": {}
+    },
+    "wall_f_97_face_f_62": {
+        "source": "wall_f_97",
+        "target": "face_f_62",
+        "attributes": {}
+    },
+    "wall_f_97_face_n346": {
+        "source": "wall_f_97",
+        "target": "face_n346",
+        "attributes": {}
+    },
+    "wall_f_97_sky_n346": {
+        "source": "wall_f_97",
+        "target": "sky_n346",
+        "attributes": {}
+    },
+    "wall_f_97_wall_f_108": {
+        "source": "wall_f_97",
+        "target": "wall_f_108",
+        "attributes": {}
+    },
+    "wall_f_97_wall_n296": {
+        "source": "wall_f_97",
+        "target": "wall_n296",
+        "attributes": {}
+    },
+    "wall_f_97_wall_f_98": {
+        "source": "wall_f_97",
+        "target": "wall_f_98",
+        "attributes": {}
+    },
+    "wall_f_97_wall_n295": {
+        "source": "wall_f_97",
+        "target": "wall_n295",
+        "attributes": {}
+    },
+    "wall_f_133_face_f_131": {
+        "source": "wall_f_133",
+        "target": "face_f_131",
+        "attributes": {}
+    },
+    "wall_f_133_face_n333": {
+        "source": "wall_f_133",
+        "target": "face_n333",
+        "attributes": {}
+    },
+    "wall_f_133_wall_f_134": {
+        "source": "wall_f_133",
+        "target": "wall_f_134",
+        "attributes": {}
+    },
+    "wall_f_133_wall_f_136": {
+        "source": "wall_f_133",
+        "target": "wall_f_136",
+        "attributes": {}
+    },
+    "wall_f_133_wall_n297": {
+        "source": "wall_f_133",
+        "target": "wall_n297",
+        "attributes": {}
+    },
+    "wall_f_133_wall_n298": {
+        "source": "wall_f_133",
+        "target": "wall_n298",
+        "attributes": {}
+    },
+    "wall_f_133_face_n334": {
+        "source": "wall_f_133",
+        "target": "face_n334",
+        "attributes": {}
+    },
+    "wall_f_133_face_n339": {
+        "source": "wall_f_133",
+        "target": "face_n339",
+        "attributes": {}
+    },
+    "wall_n234_wall_f_19": {
+        "source": "wall_n234",
+        "target": "wall_f_19",
+        "attributes": {}
+    },
+    "wall_n234_wall_n233": {
+        "source": "wall_n234",
+        "target": "wall_n233",
+        "attributes": {}
+    },
+    "wall_n234_wall_n236": {
+        "source": "wall_n234",
+        "target": "wall_n236",
+        "attributes": {}
+    },
+    "wall_f_98_gls_g_43": {
+        "source": "wall_f_98",
+        "target": "gls_g_43",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_98_face_n347": {
+        "source": "wall_f_98",
+        "target": "face_n347",
+        "attributes": {}
+    },
+    "wall_f_98_sky_n347": {
+        "source": "wall_f_98",
+        "target": "sky_n347",
+        "attributes": {}
+    },
+    "wall_f_98_wall_n295": {
+        "source": "wall_f_98",
+        "target": "wall_n295",
+        "attributes": {}
+    },
+    "wall_f_98_wall_f_99": {
+        "source": "wall_f_98",
+        "target": "wall_f_99",
+        "attributes": {}
+    },
+    "wall_f_98_wall_f_111": {
+        "source": "wall_f_98",
+        "target": "wall_f_111",
+        "attributes": {}
+    },
+    "wall_f_98_wall_f_112": {
+        "source": "wall_f_98",
+        "target": "wall_f_112",
+        "attributes": {}
+    },
+    "wall_f_98_wall_f_130": {
+        "source": "wall_f_98",
+        "target": "wall_f_130",
+        "attributes": {}
+    },
+    "wall_f_98_face_n333": {
+        "source": "wall_f_98",
+        "target": "face_n333",
+        "attributes": {}
+    },
+    "wall_f_134_face_f_131": {
+        "source": "wall_f_134",
+        "target": "face_f_131",
+        "attributes": {}
+    },
+    "wall_f_134_wall_f_130": {
+        "source": "wall_f_134",
+        "target": "wall_f_130",
+        "attributes": {}
+    },
+    "wall_f_134_wall_f_133": {
+        "source": "wall_f_134",
+        "target": "wall_f_133",
+        "attributes": {}
+    },
+    "wall_f_134_wall_f_135": {
+        "source": "wall_f_134",
+        "target": "wall_f_135",
+        "attributes": {}
+    },
+    "wall_f_134_face_n334": {
+        "source": "wall_f_134",
+        "target": "face_n334",
+        "attributes": {}
+    },
+    "wall_n235_wall_n233": {
+        "source": "wall_n235",
+        "target": "wall_n233",
+        "attributes": {}
+    },
+    "wall_n235_wall_n236": {
+        "source": "wall_n235",
+        "target": "wall_n236",
+        "attributes": {}
+    },
+    "wall_f_99_gls_g_54": {
+        "source": "wall_f_99",
+        "target": "gls_g_54",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_99_face_n344": {
+        "source": "wall_f_99",
+        "target": "face_n344",
+        "attributes": {}
+    },
+    "wall_f_99_sky_n344": {
+        "source": "wall_f_99",
+        "target": "sky_n344",
+        "attributes": {}
+    },
+    "wall_f_99_wall_f_111": {
+        "source": "wall_f_99",
+        "target": "wall_f_111",
+        "attributes": {}
+    },
+    "wall_f_99_wall_f_112": {
+        "source": "wall_f_99",
+        "target": "wall_f_112",
+        "attributes": {}
+    },
+    "wall_f_99_wall_f_100": {
+        "source": "wall_f_99",
+        "target": "wall_f_100",
+        "attributes": {}
+    },
+    "wall_f_135_face_f_131": {
+        "source": "wall_f_135",
+        "target": "face_f_131",
+        "attributes": {}
+    },
+    "wall_f_135_wall_f_136": {
+        "source": "wall_f_135",
+        "target": "wall_f_136",
+        "attributes": {}
+    },
+    "wall_f_135_wall_f_134": {
+        "source": "wall_f_135",
+        "target": "wall_f_134",
+        "attributes": {}
+    },
+    "wall_f_135_face_n334": {
+        "source": "wall_f_135",
+        "target": "face_n334",
+        "attributes": {}
+    },
+    "wall_n236_wall_f_44": {
+        "source": "wall_n236",
+        "target": "wall_f_44",
+        "attributes": {}
+    },
+    "wall_n236_wall_n234": {
+        "source": "wall_n236",
+        "target": "wall_n234",
+        "attributes": {}
+    },
+    "wall_n236_wall_n235": {
+        "source": "wall_n236",
+        "target": "wall_n235",
+        "attributes": {}
+    },
+    "wall_f_100_face_n344": {
+        "source": "wall_f_100",
+        "target": "face_n344",
+        "attributes": {}
+    },
+    "wall_f_100_sky_n344": {
+        "source": "wall_f_100",
+        "target": "sky_n344",
+        "attributes": {}
+    },
+    "wall_f_100_wall_f_99": {
+        "source": "wall_f_100",
+        "target": "wall_f_99",
+        "attributes": {}
+    },
+    "wall_f_100_wall_f_101": {
+        "source": "wall_f_100",
+        "target": "wall_f_101",
+        "attributes": {}
+    },
+    "wall_f_136_face_f_131": {
+        "source": "wall_f_136",
+        "target": "face_f_131",
+        "attributes": {}
+    },
+    "wall_f_136_face_n330": {
+        "source": "wall_f_136",
+        "target": "face_n330",
+        "attributes": {}
+    },
+    "wall_f_136_wall_f_129": {
+        "source": "wall_f_136",
+        "target": "wall_f_129",
+        "attributes": {}
+    },
+    "wall_f_136_wall_f_135": {
+        "source": "wall_f_136",
+        "target": "wall_f_135",
+        "attributes": {}
+    },
+    "wall_f_136_wall_n297": {
+        "source": "wall_f_136",
+        "target": "wall_n297",
+        "attributes": {}
+    },
+    "wall_f_136_wall_n298": {
+        "source": "wall_f_136",
+        "target": "wall_n298",
+        "attributes": {}
+    },
+    "wall_f_136_face_n334": {
+        "source": "wall_f_136",
+        "target": "face_n334",
+        "attributes": {}
+    },
+    "wall_f_136_face_n336": {
+        "source": "wall_f_136",
+        "target": "face_n336",
+        "attributes": {}
+    },
+    "wall_n237_wall_n238": {
+        "source": "wall_n237",
+        "target": "wall_n238",
+        "attributes": {}
+    },
+    "wall_n237_wall_n239": {
+        "source": "wall_n237",
+        "target": "wall_n239",
+        "attributes": {}
+    },
+    "wall_f_101_gls_g_52": {
+        "source": "wall_f_101",
+        "target": "gls_g_52",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_101_face_n344": {
+        "source": "wall_f_101",
+        "target": "face_n344",
+        "attributes": {}
+    },
+    "wall_f_101_sky_n344": {
+        "source": "wall_f_101",
+        "target": "sky_n344",
+        "attributes": {}
+    },
+    "wall_f_101_wall_f_100": {
+        "source": "wall_f_101",
+        "target": "wall_f_100",
+        "attributes": {}
+    },
+    "wall_f_101_wall_f_102": {
+        "source": "wall_f_101",
+        "target": "wall_f_102",
+        "attributes": {}
+    },
+    "wall_f_101_wall_n294": {
+        "source": "wall_f_101",
+        "target": "wall_n294",
+        "attributes": {}
+    },
+    "wall_f_137_face_f_132": {
+        "source": "wall_f_137",
+        "target": "face_f_132",
+        "attributes": {}
+    },
+    "wall_f_137_wall_n242": {
+        "source": "wall_f_137",
+        "target": "wall_n242",
+        "attributes": {}
+    },
+    "wall_f_137_wall_f_138": {
+        "source": "wall_f_137",
+        "target": "wall_f_138",
+        "attributes": {}
+    },
+    "wall_f_137_wall_f_149": {
+        "source": "wall_f_137",
+        "target": "wall_f_149",
+        "attributes": {}
+    },
+    "wall_f_137_face_f_148": {
+        "source": "wall_f_137",
+        "target": "face_f_148",
+        "attributes": {}
+    },
+    "wall_n273_wall_n282": {
+        "source": "wall_n273",
+        "target": "wall_n282",
+        "attributes": {}
+    },
+    "wall_n273_wall_n283": {
+        "source": "wall_n273",
+        "target": "wall_n283",
+        "attributes": {}
+    },
+    "wall_n273_wall_n293": {
+        "source": "wall_n273",
+        "target": "wall_n293",
+        "attributes": {}
+    },
+    "wall_n273_face_n330": {
+        "source": "wall_n273",
+        "target": "face_n330",
+        "attributes": {}
+    },
+    "wall_n273_face_n345": {
+        "source": "wall_n273",
+        "target": "face_n345",
+        "attributes": {}
+    },
+    "wall_n273_sky_n345": {
+        "source": "wall_n273",
+        "target": "sky_n345",
+        "attributes": {}
+    },
+    "wall_n238_wall_f_86": {
+        "source": "wall_n238",
+        "target": "wall_f_86",
+        "attributes": {}
+    },
+    "wall_n238_wall_n237": {
+        "source": "wall_n238",
+        "target": "wall_n237",
+        "attributes": {}
+    },
+    "wall_n238_wall_n240": {
+        "source": "wall_n238",
+        "target": "wall_n240",
+        "attributes": {}
+    },
+    "wall_f_31_gls_g_17": {
+        "source": "wall_f_31",
+        "target": "gls_g_17",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_31_face_n309": {
+        "source": "wall_f_31",
+        "target": "face_n309",
+        "attributes": {}
+    },
+    "wall_f_31_face_n315": {
+        "source": "wall_f_31",
+        "target": "face_n315",
+        "attributes": {}
+    },
+    "wall_f_31_wall_f_36": {
+        "source": "wall_f_31",
+        "target": "wall_f_36",
+        "attributes": {}
+    },
+    "wall_f_31_wall_n290": {
+        "source": "wall_f_31",
+        "target": "wall_n290",
+        "attributes": {}
+    },
+    "wall_f_31_wall_f_37": {
+        "source": "wall_f_31",
+        "target": "wall_f_37",
+        "attributes": {}
+    },
+    "wall_f_31_wall_n289": {
+        "source": "wall_f_31",
+        "target": "wall_n289",
+        "attributes": {}
+    },
+    "wall_f_31_face_n321": {
+        "source": "wall_f_31",
+        "target": "face_n321",
+        "attributes": {}
+    },
+    "wall_f_31_face_n323": {
+        "source": "wall_f_31",
+        "target": "face_n323",
+        "attributes": {}
+    },
+    "wall_f_31_face_n328": {
+        "source": "wall_f_31",
+        "target": "face_n328",
+        "attributes": {}
+    },
+    "wall_f_102_gls_g_51": {
+        "source": "wall_f_102",
+        "target": "gls_g_51",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_102_wall_f_71": {
+        "source": "wall_f_102",
+        "target": "wall_f_71",
+        "attributes": {}
+    },
+    "wall_f_102_wall_n294": {
+        "source": "wall_f_102",
+        "target": "wall_n294",
+        "attributes": {}
+    },
+    "wall_f_102_wall_f_103": {
+        "source": "wall_f_102",
+        "target": "wall_f_103",
+        "attributes": {}
+    },
+    "wall_f_102_wall_n280": {
+        "source": "wall_f_102",
+        "target": "wall_n280",
+        "attributes": {}
+    },
+    "wall_f_138_face_f_132": {
+        "source": "wall_f_138",
+        "target": "face_f_132",
+        "attributes": {}
+    },
+    "wall_f_138_wall_f_137": {
+        "source": "wall_f_138",
+        "target": "wall_f_137",
+        "attributes": {}
+    },
+    "wall_f_138_wall_f_139": {
+        "source": "wall_f_138",
+        "target": "wall_f_139",
+        "attributes": {}
+    },
+    "wall_f_138_wall_f_150": {
+        "source": "wall_f_138",
+        "target": "wall_f_150",
+        "attributes": {}
+    },
+    "wall_f_138_face_f_148": {
+        "source": "wall_f_138",
+        "target": "face_f_148",
+        "attributes": {}
+    },
+    "wall_n239_wall_n237": {
+        "source": "wall_n239",
+        "target": "wall_n237",
+        "attributes": {}
+    },
+    "wall_n239_wall_n240": {
+        "source": "wall_n239",
+        "target": "wall_n240",
+        "attributes": {}
+    },
+    "wall_n239_wall_n241": {
+        "source": "wall_n239",
+        "target": "wall_n241",
+        "attributes": {}
+    },
+    "wall_f_32_gls_g_15": {
+        "source": "wall_f_32",
+        "target": "gls_g_15",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_32_face_n305": {
+        "source": "wall_f_32",
+        "target": "face_n305",
+        "attributes": {}
+    },
+    "wall_f_32_face_n311": {
+        "source": "wall_f_32",
+        "target": "face_n311",
+        "attributes": {}
+    },
+    "wall_f_32_face_n317": {
+        "source": "wall_f_32",
+        "target": "face_n317",
+        "attributes": {}
+    },
+    "wall_f_32_face_n324": {
+        "source": "wall_f_32",
+        "target": "face_n324",
+        "attributes": {}
+    },
+    "wall_f_32_wall_f_41": {
+        "source": "wall_f_32",
+        "target": "wall_f_41",
+        "attributes": {}
+    },
+    "wall_f_32_wall_f_42": {
+        "source": "wall_f_32",
+        "target": "wall_f_42",
+        "attributes": {}
+    },
+    "wall_f_32_wall_f_33": {
+        "source": "wall_f_32",
+        "target": "wall_f_33",
+        "attributes": {}
+    },
+    "wall_f_103_gls_g_50": {
+        "source": "wall_f_103",
+        "target": "gls_g_50",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_103_face_n343": {
+        "source": "wall_f_103",
+        "target": "face_n343",
+        "attributes": {}
+    },
+    "wall_f_103_sky_n343": {
+        "source": "wall_f_103",
+        "target": "sky_n343",
+        "attributes": {}
+    },
+    "wall_f_103_wall_n280": {
+        "source": "wall_f_103",
+        "target": "wall_n280",
+        "attributes": {}
+    },
+    "wall_f_103_wall_f_104": {
+        "source": "wall_f_103",
+        "target": "wall_f_104",
+        "attributes": {}
+    },
+    "wall_f_103_wall_n281": {
+        "source": "wall_f_103",
+        "target": "wall_n281",
+        "attributes": {}
+    },
+    "wall_f_139_face_f_132": {
+        "source": "wall_f_139",
+        "target": "face_f_132",
+        "attributes": {}
+    },
+    "wall_f_139_wall_f_138": {
+        "source": "wall_f_139",
+        "target": "wall_f_138",
+        "attributes": {}
+    },
+    "wall_f_139_wall_f_151": {
+        "source": "wall_f_139",
+        "target": "wall_f_151",
+        "attributes": {}
+    },
+    "wall_f_139_face_f_148": {
+        "source": "wall_f_139",
+        "target": "face_f_148",
+        "attributes": {}
+    },
+    "wall_n240_wall_f_115": {
+        "source": "wall_n240",
+        "target": "wall_f_115",
+        "attributes": {}
+    },
+    "wall_n240_wall_n238": {
+        "source": "wall_n240",
+        "target": "wall_n238",
+        "attributes": {}
+    },
+    "wall_n240_wall_n239": {
+        "source": "wall_n240",
+        "target": "wall_n239",
+        "attributes": {}
+    },
+    "wall_n240_wall_n242": {
+        "source": "wall_n240",
+        "target": "wall_n242",
+        "attributes": {}
+    },
+    "wall_f_33_gls_g_21": {
+        "source": "wall_f_33",
+        "target": "gls_g_21",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_33_face_n305": {
+        "source": "wall_f_33",
+        "target": "face_n305",
+        "attributes": {}
+    },
+    "wall_f_33_face_n311": {
+        "source": "wall_f_33",
+        "target": "face_n311",
+        "attributes": {}
+    },
+    "wall_f_33_wall_f_32": {
+        "source": "wall_f_33",
+        "target": "wall_f_32",
+        "attributes": {}
+    },
+    "wall_f_33_wall_f_34": {
+        "source": "wall_f_33",
+        "target": "wall_f_34",
+        "attributes": {}
+    },
+    "wall_f_33_face_n317": {
+        "source": "wall_f_33",
+        "target": "face_n317",
+        "attributes": {}
+    },
+    "wall_f_33_face_n324": {
+        "source": "wall_f_33",
+        "target": "face_n324",
+        "attributes": {}
+    },
+    "wall_f_104_gls_g_49": {
+        "source": "wall_f_104",
+        "target": "gls_g_49",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_104_wall_f_73": {
+        "source": "wall_f_104",
+        "target": "wall_f_73",
+        "attributes": {}
+    },
+    "wall_f_104_wall_n281": {
+        "source": "wall_f_104",
+        "target": "wall_n281",
+        "attributes": {}
+    },
+    "wall_f_104_wall_f_105": {
+        "source": "wall_f_104",
+        "target": "wall_f_105",
+        "attributes": {}
+    },
+    "wall_f_104_wall_n292": {
+        "source": "wall_f_104",
+        "target": "wall_n292",
+        "attributes": {}
+    },
+    "wall_n241_wall_n239": {
+        "source": "wall_n241",
+        "target": "wall_n239",
+        "attributes": {}
+    },
+    "wall_n241_wall_n242": {
+        "source": "wall_n241",
+        "target": "wall_n242",
+        "attributes": {}
+    },
+    "wall_n241_wall_n243": {
+        "source": "wall_n241",
+        "target": "wall_n243",
+        "attributes": {}
+    },
+    "wall_f_34_gls_g_20": {
+        "source": "wall_f_34",
+        "target": "gls_g_20",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_34_face_n305": {
+        "source": "wall_f_34",
+        "target": "face_n305",
+        "attributes": {}
+    },
+    "wall_f_34_face_n311": {
+        "source": "wall_f_34",
+        "target": "face_n311",
+        "attributes": {}
+    },
+    "wall_f_34_wall_f_33": {
+        "source": "wall_f_34",
+        "target": "wall_f_33",
+        "attributes": {}
+    },
+    "wall_f_34_wall_f_35": {
+        "source": "wall_f_34",
+        "target": "wall_f_35",
+        "attributes": {}
+    },
+    "wall_f_34_wall_n288": {
+        "source": "wall_f_34",
+        "target": "wall_n288",
+        "attributes": {}
+    },
+    "wall_f_34_face_n317": {
+        "source": "wall_f_34",
+        "target": "face_n317",
+        "attributes": {}
+    },
+    "wall_f_34_face_n324": {
+        "source": "wall_f_34",
+        "target": "face_n324",
+        "attributes": {}
+    },
+    "wall_f_105_gls_g_48": {
+        "source": "wall_f_105",
+        "target": "gls_g_48",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_105_face_n342": {
+        "source": "wall_f_105",
+        "target": "face_n342",
+        "attributes": {}
+    },
+    "wall_f_105_sky_n342": {
+        "source": "wall_f_105",
+        "target": "sky_n342",
+        "attributes": {}
+    },
+    "wall_f_105_wall_n292": {
+        "source": "wall_f_105",
+        "target": "wall_n292",
+        "attributes": {}
+    },
+    "wall_f_105_wall_f_106": {
+        "source": "wall_f_105",
+        "target": "wall_f_106",
+        "attributes": {}
+    },
+    "wall_n242_wall_f_137": {
+        "source": "wall_n242",
+        "target": "wall_f_137",
+        "attributes": {}
+    },
+    "wall_n242_wall_n240": {
+        "source": "wall_n242",
+        "target": "wall_n240",
+        "attributes": {}
+    },
+    "wall_n242_wall_n241": {
+        "source": "wall_n242",
+        "target": "wall_n241",
+        "attributes": {}
+    },
+    "wall_n242_wall_n244": {
+        "source": "wall_n242",
+        "target": "wall_n244",
+        "attributes": {}
+    },
+    "wall_f_35_wall_f_10": {
+        "source": "wall_f_35",
+        "target": "wall_f_10",
+        "attributes": {}
+    },
+    "wall_f_35_wall_n288": {
+        "source": "wall_f_35",
+        "target": "wall_n288",
+        "attributes": {}
+    },
+    "wall_f_35_wall_f_36": {
+        "source": "wall_f_35",
+        "target": "wall_f_36",
+        "attributes": {}
+    },
+    "wall_f_35_wall_n250": {
+        "source": "wall_f_35",
+        "target": "wall_n250",
+        "attributes": {}
+    },
+    "wall_f_35_wall_n252": {
+        "source": "wall_f_35",
+        "target": "wall_n252",
+        "attributes": {}
+    },
+    "wall_f_106_gls_g_47": {
+        "source": "wall_f_106",
+        "target": "gls_g_47",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_106_wall_f_75": {
+        "source": "wall_f_106",
+        "target": "wall_f_75",
+        "attributes": {}
+    },
+    "wall_f_106_wall_f_105": {
+        "source": "wall_f_106",
+        "target": "wall_f_105",
+        "attributes": {}
+    },
+    "wall_f_106_wall_f_107": {
+        "source": "wall_f_106",
+        "target": "wall_f_107",
+        "attributes": {}
+    },
+    "wall_n278_wall_f_57": {
+        "source": "wall_n278",
+        "target": "wall_f_57",
+        "attributes": {}
+    },
+    "wall_n278_wall_f_60": {
+        "source": "wall_n278",
+        "target": "wall_f_60",
+        "attributes": {}
+    },
+    "wall_n278_wall_n279": {
+        "source": "wall_n278",
+        "target": "wall_n279",
+        "attributes": {}
+    },
+    "wall_n243_wall_n241": {
+        "source": "wall_n243",
+        "target": "wall_n241",
+        "attributes": {}
+    },
+    "wall_n243_wall_n245": {
+        "source": "wall_n243",
+        "target": "wall_n245",
+        "attributes": {}
+    },
+    "wall_n243_wall_n244": {
+        "source": "wall_n243",
+        "target": "wall_n244",
+        "attributes": {}
+    },
+    "wall_f_36_gls_g_18": {
+        "source": "wall_f_36",
+        "target": "gls_g_18",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_36_face_n307": {
+        "source": "wall_f_36",
+        "target": "face_n307",
+        "attributes": {}
+    },
+    "wall_f_36_face_n313": {
+        "source": "wall_f_36",
+        "target": "face_n313",
+        "attributes": {}
+    },
+    "wall_f_36_wall_n290": {
+        "source": "wall_f_36",
+        "target": "wall_n290",
+        "attributes": {}
+    },
+    "wall_f_36_wall_n250": {
+        "source": "wall_f_36",
+        "target": "wall_n250",
+        "attributes": {}
+    },
+    "wall_f_36_wall_n252": {
+        "source": "wall_f_36",
+        "target": "wall_n252",
+        "attributes": {}
+    },
+    "wall_f_36_face_n319": {
+        "source": "wall_f_36",
+        "target": "face_n319",
+        "attributes": {}
+    },
+    "wall_f_36_face_n323": {
+        "source": "wall_f_36",
+        "target": "face_n323",
+        "attributes": {}
+    },
+    "wall_f_36_face_n326": {
+        "source": "wall_f_36",
+        "target": "face_n326",
+        "attributes": {}
+    },
+    "wall_f_107_gls_g_46": {
+        "source": "wall_f_107",
+        "target": "gls_g_46",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_107_wall_f_76": {
+        "source": "wall_f_107",
+        "target": "wall_f_76",
+        "attributes": {}
+    },
+    "wall_f_107_wall_f_106": {
+        "source": "wall_f_107",
+        "target": "wall_f_106",
+        "attributes": {}
+    },
+    "wall_f_107_wall_f_108": {
+        "source": "wall_f_107",
+        "target": "wall_f_108",
+        "attributes": {}
+    },
+    "wall_f_107_wall_n273": {
+        "source": "wall_f_107",
+        "target": "wall_n273",
+        "attributes": {}
+    },
+    "wall_f_107_wall_n282": {
+        "source": "wall_f_107",
+        "target": "wall_n282",
+        "attributes": {}
+    },
+    "wall_f_107_wall_n283": {
+        "source": "wall_f_107",
+        "target": "wall_n283",
+        "attributes": {}
+    },
+    "wall_n279_wall_n278": {
+        "source": "wall_n279",
+        "target": "wall_n278",
+        "attributes": {}
+    },
+    "wall_n244_wall_f_149": {
+        "source": "wall_n244",
+        "target": "wall_f_149",
+        "attributes": {}
+    },
+    "wall_n244_wall_n242": {
+        "source": "wall_n244",
+        "target": "wall_n242",
+        "attributes": {}
+    },
+    "wall_n244_wall_n243": {
+        "source": "wall_n244",
+        "target": "wall_n243",
+        "attributes": {}
+    },
+    "wall_n244_wall_n246": {
+        "source": "wall_n244",
+        "target": "wall_n246",
+        "attributes": {}
+    },
+    "wall_f_37_gls_g_16": {
+        "source": "wall_f_37",
+        "target": "gls_g_16",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_37_face_n310": {
+        "source": "wall_f_37",
+        "target": "face_n310",
+        "attributes": {}
+    },
+    "wall_f_37_face_n316": {
+        "source": "wall_f_37",
+        "target": "face_n316",
+        "attributes": {}
+    },
+    "wall_f_37_wall_n289": {
+        "source": "wall_f_37",
+        "target": "wall_n289",
+        "attributes": {}
+    },
+    "wall_f_37_wall_f_40": {
+        "source": "wall_f_37",
+        "target": "wall_f_40",
+        "attributes": {}
+    },
+    "wall_f_37_wall_f_41": {
+        "source": "wall_f_37",
+        "target": "wall_f_41",
+        "attributes": {}
+    },
+    "wall_f_37_face_n322": {
+        "source": "wall_f_37",
+        "target": "face_n322",
+        "attributes": {}
+    },
+    "wall_f_37_face_n329": {
+        "source": "wall_f_37",
+        "target": "face_n329",
+        "attributes": {}
+    },
+    "wall_f_108_gls_g_45": {
+        "source": "wall_f_108",
+        "target": "gls_g_45",
+        "attributes": {
+            "attr": "glazing"
+        }
+    },
+    "wall_f_108_wall_n296": {
+        "source": "wall_f_108",
+        "target": "wall_n296",
+        "attributes": {}
+    },
+    "wall_f_108_wall_n273": {
+        "source": "wall_f_108",
+        "target": "wall_n273",
+        "attributes": {}
+    },
+    "wall_f_108_wall_n282": {
+        "source": "wall_f_108",
+        "target": "wall_n282",
+        "attributes": {}
+    },
+    "wall_f_108_wall_n283": {
+        "source": "wall_f_108",
+        "target": "wall_n283",
+        "attributes": {}
+    },
+    "wall_f_108_wall_f_127": {
+        "source": "wall_f_108",
+        "target": "wall_f_127",
+        "attributes": {}
+    },
+    "wall_f_108_face_n330": {
+        "source": "wall_f_108",
+        "target": "face_n330",
+        "attributes": {}
+    },
+    "wall_f_108_face_n345": {
+        "source": "wall_f_108",
+        "target": "face_n345",
+        "attributes": {}
+    },
+    "wall_f_108_sky_n345": {
+        "source": "wall_f_108",
+        "target": "sky_n345",
+        "attributes": {}
+    },
+    "wall_n280_wall_f_102": {
+        "source": "wall_n280",
+        "target": "wall_f_102",
+        "attributes": {}
+    },
+    "wall_n280_wall_f_103": {
+        "source": "wall_n280",
+        "target": "wall_f_103",
+        "attributes": {}
+    },
+    "wall_n280_wall_n294": {
+        "source": "wall_n280",
+        "target": "wall_n294",
+        "attributes": {}
+    },
+    "wall_n280_face_n343": {
+        "source": "wall_n280",
+        "target": "face_n343",
+        "attributes": {}
+    },
+    "wall_n280_sky_n343": {
+        "source": "wall_n280",
+        "target": "sky_n343",
+        "attributes": {}
+    },
+    "wall_f_40_face_f_38": {
+        "source": "wall_f_40",
+        "target": "face_f_38",
+        "attributes": {}
+    },
+    "wall_f_40_face_n310": {
+        "source": "wall_f_40",
+        "target": "face_n310",
+        "attributes": {}
+    },
+    "wall_f_40_face_n316": {
+        "source": "wall_f_40",
+        "target": "face_n316",
+        "attributes": {}
+    },
+    "wall_f_40_wall_f_41": {
+        "source": "wall_f_40",
+        "target": "wall_f_41",
+        "attributes": {}
+    },
+    "wall_f_40_wall_f_43": {
+        "source": "wall_f_40",
+        "target": "wall_f_43",
+        "attributes": {}
+    },
+    "wall_f_40_wall_n289": {
+        "source": "wall_f_40",
+        "target": "wall_n289",
+        "attributes": {}
+    },
+    "wall_f_40_wall_n290": {
+        "source": "wall_f_40",
+        "target": "wall_n290",
+        "attributes": {}
+    },
+    "wall_f_40_wall_f_53": {
+        "source": "wall_f_40",
+        "target": "wall_f_53",
+        "attributes": {}
+    },
+    "wall_f_40_face_f_51": {
+        "source": "wall_f_40",
+        "target": "face_f_51",
+        "attributes": {}
+    },
+    "wall_f_40_face_n322": {
+        "source": "wall_f_40",
+        "target": "face_n322",
+        "attributes": {}
+    },
+    "wall_f_40_face_n329": {
+        "source": "wall_f_40",
+        "target": "face_n329",
+        "attributes": {}
+    },
+    "wall_f_111_face_f_109": {
+        "source": "wall_f_111",
+        "target": "face_f_109",
+        "attributes": {}
+    },
+    "wall_f_111_face_n347": {
+        "source": "wall_f_111",
+        "target": "face_n347",
+        "attributes": {}
+    },
+    "wall_f_111_sky_n347": {
+        "source": "wall_f_111",
+        "target": "sky_n347",
+        "attributes": {}
+    },
+    "wall_f_111_wall_f_112": {
+        "source": "wall_f_111",
+        "target": "wall_f_112",
+        "attributes": {}
+    },
+    "wall_f_111_wall_f_133": {
+        "source": "wall_f_111",
+        "target": "wall_f_133",
+        "attributes": {}
+    },
+    "wall_f_111_face_f_131": {
+        "source": "wall_f_111",
+        "target": "face_f_131",
+        "attributes": {}
+    },
+    "wall_f_111_face_n333": {
+        "source": "wall_f_111",
+        "target": "face_n333",
+        "attributes": {}
+    },
+    "wall_f_111_wall_f_114": {
+        "source": "wall_f_111",
+        "target": "wall_f_114",
+        "attributes": {}
+    },
+    "wall_f_111_wall_n295": {
+        "source": "wall_f_111",
+        "target": "wall_n295",
+        "attributes": {}
+    },
+    "wall_f_111_wall_n296": {
+        "source": "wall_f_111",
+        "target": "wall_n296",
+        "attributes": {}
+    },
+    "wall_n245_wall_n243": {
+        "source": "wall_n245",
+        "target": "wall_n243",
+        "attributes": {}
+    },
+    "wall_n245_wall_n246": {
+        "source": "wall_n245",
+        "target": "wall_n246",
+        "attributes": {}
+    },
+    "wall_f_149_face_f_148": {
+        "source": "wall_f_149",
+        "target": "face_f_148",
+        "attributes": {}
+    },
+    "wall_f_149_wall_f_150": {
+        "source": "wall_f_149",
+        "target": "wall_f_150",
+        "attributes": {}
+    },
+    "wall_f_149_wall_f_160": {
+        "source": "wall_f_149",
+        "target": "wall_f_160",
+        "attributes": {}
+    },
+    "wall_f_149_face_f_159": {
+        "source": "wall_f_149",
+        "target": "face_f_159",
+        "attributes": {}
+    },
+    "wall_f_149_wall_n244": {
+        "source": "wall_f_149",
+        "target": "wall_n244",
+        "attributes": {}
+    },
+    "wall_n281_wall_f_103": {
+        "source": "wall_n281",
+        "target": "wall_f_103",
+        "attributes": {}
+    },
+    "wall_n281_wall_f_104": {
+        "source": "wall_n281",
+        "target": "wall_f_104",
+        "attributes": {}
+    },
+    "wall_n281_face_n343": {
+        "source": "wall_n281",
+        "target": "face_n343",
+        "attributes": {}
+    },
+    "wall_n281_sky_n343": {
+        "source": "wall_n281",
+        "target": "sky_n343",
+        "attributes": {}
+    },
+    "wall_n281_wall_n283": {
+        "source": "wall_n281",
+        "target": "wall_n283",
+        "attributes": {}
+    },
+    "wall_n281_wall_n291": {
+        "source": "wall_n281",
+        "target": "wall_n291",
+        "attributes": {}
+    },
+    "wall_n281_wall_n292": {
+        "source": "wall_n281",
+        "target": "wall_n292",
+        "attributes": {}
+    },
+    "wall_n281_wall_n293": {
+        "source": "wall_n281",
+        "target": "wall_n293",
+        "attributes": {}
+    },
+    "wall_n246_wall_f_160": {
+        "source": "wall_n246",
+        "target": "wall_f_160",
+        "attributes": {}
+    },
+    "wall_n246_wall_n244": {
+        "source": "wall_n246",
+        "target": "wall_n244",
+        "attributes": {}
+    },
+    "wall_n246_wall_n245": {
+        "source": "wall_n246",
+        "target": "wall_n245",
+        "attributes": {}
+    },
+    "sky_n344_wall_f_68": {
+        "source": "sky_n344",
+        "target": "wall_f_68",
+        "attributes": {}
+    },
+    "sky_n344_wall_f_99": {
+        "source": "sky_n344",
+        "target": "wall_f_99",
+        "attributes": {}
+    },
+    "sky_n344_face_n344": {
+        "source": "sky_n344",
+        "target": "face_n344",
+        "attributes": {}
+    },
+    "sky_n344_wall_f_69": {
+        "source": "sky_n344",
+        "target": "wall_f_69",
+        "attributes": {}
+    },
+    "sky_n344_wall_f_100": {
+        "source": "sky_n344",
+        "target": "wall_f_100",
+        "attributes": {}
+    },
+    "sky_n344_wall_f_70": {
+        "source": "sky_n344",
+        "target": "wall_f_70",
+        "attributes": {}
+    },
+    "sky_n344_wall_f_101": {
+        "source": "sky_n344",
+        "target": "wall_f_101",
+        "attributes": {}
+    },
+    "sky_n344_wall_f_83": {
+        "source": "sky_n344",
+        "target": "wall_f_83",
+        "attributes": {}
+    },
+    "sky_n344_wall_f_112": {
+        "source": "sky_n344",
+        "target": "wall_f_112",
+        "attributes": {}
+    },
+    "sky_n344_face_f_109": {
+        "source": "sky_n344",
+        "target": "face_f_109",
+        "attributes": {}
+    },
+    "sky_n344_wall_n294": {
+        "source": "sky_n344",
+        "target": "wall_n294",
+        "attributes": {}
+    },
+    "sky_n342_wall_f_74": {
+        "source": "sky_n342",
+        "target": "wall_f_74",
+        "attributes": {}
+    },
+    "sky_n342_wall_f_105": {
+        "source": "sky_n342",
+        "target": "wall_f_105",
+        "attributes": {}
+    },
+    "sky_n342_face_n342": {
+        "source": "sky_n342",
+        "target": "face_n342",
+        "attributes": {}
+    },
+    "sky_n342_wall_n291": {
+        "source": "sky_n342",
+        "target": "wall_n291",
+        "attributes": {}
+    },
+    "sky_n342_wall_n292": {
+        "source": "sky_n342",
+        "target": "wall_n292",
+        "attributes": {}
+    },
+    "sky_n345_wall_f_85": {
+        "source": "sky_n345",
+        "target": "wall_f_85",
+        "attributes": {}
+    },
+    "sky_n345_wall_f_114": {
+        "source": "sky_n345",
+        "target": "wall_f_114",
+        "attributes": {}
+    },
+    "sky_n345_face_f_109": {
+        "source": "sky_n345",
+        "target": "face_f_109",
+        "attributes": {}
+    },
+    "sky_n345_face_n345": {
+        "source": "sky_n345",
+        "target": "face_n345",
+        "attributes": {}
+    },
+    "sky_n345_wall_f_108": {
+        "source": "sky_n345",
+        "target": "wall_f_108",
+        "attributes": {}
+    },
+    "sky_n345_wall_n273": {
+        "source": "sky_n345",
+        "target": "wall_n273",
+        "attributes": {}
+    },
+    "sky_n345_sky_n346": {
+        "source": "sky_n345",
+        "target": "sky_n346",
+        "attributes": {}
+    },
+    "sky_n347_wall_f_67": {
+        "source": "sky_n347",
+        "target": "wall_f_67",
+        "attributes": {}
+    },
+    "sky_n347_wall_f_98": {
+        "source": "sky_n347",
+        "target": "wall_f_98",
+        "attributes": {}
+    },
+    "sky_n347_face_n347": {
+        "source": "sky_n347",
+        "target": "face_n347",
+        "attributes": {}
+    },
+    "sky_n347_wall_f_82": {
+        "source": "sky_n347",
+        "target": "wall_f_82",
+        "attributes": {}
+    },
+    "sky_n347_wall_f_111": {
+        "source": "sky_n347",
+        "target": "wall_f_111",
+        "attributes": {}
+    },
+    "sky_n347_face_f_109": {
+        "source": "sky_n347",
+        "target": "face_f_109",
+        "attributes": {}
+    },
+    "sky_n347_wall_n295": {
+        "source": "sky_n347",
+        "target": "wall_n295",
+        "attributes": {}
+    },
+    "sky_n347_face_n346": {
+        "source": "sky_n347",
+        "target": "face_n346",
+        "attributes": {}
+    },
+    "sky_n347_sky_n346": {
+        "source": "sky_n347",
+        "target": "sky_n346",
+        "attributes": {}
+    },
+    "sky_n346_wall_f_97": {
+        "source": "sky_n346",
+        "target": "wall_f_97",
+        "attributes": {}
+    },
+    "sky_n346_face_f_62": {
+        "source": "sky_n346",
+        "target": "face_f_62",
+        "attributes": {}
+    },
+    "sky_n346_face_n346": {
+        "source": "sky_n346",
+        "target": "face_n346",
+        "attributes": {}
+    },
+    "sky_n346_sky_n347": {
+        "source": "sky_n346",
+        "target": "sky_n347",
+        "attributes": {}
+    },
+    "sky_n346_wall_n296": {
+        "source": "sky_n346",
+        "target": "wall_n296",
+        "attributes": {}
+    },
+    "sky_n346_face_n345": {
+        "source": "sky_n346",
+        "target": "face_n345",
+        "attributes": {}
+    },
+    "sky_n346_sky_n345": {
+        "source": "sky_n346",
+        "target": "sky_n345",
+        "attributes": {}
+    },
+    "sky_n343_wall_f_72": {
+        "source": "sky_n343",
+        "target": "wall_f_72",
+        "attributes": {}
+    },
+    "sky_n343_wall_f_103": {
+        "source": "sky_n343",
+        "target": "wall_f_103",
+        "attributes": {}
+    },
+    "sky_n343_face_n343": {
+        "source": "sky_n343",
+        "target": "face_n343",
+        "attributes": {}
+    },
+    "sky_n343_wall_f_84": {
+        "source": "sky_n343",
+        "target": "wall_f_84",
+        "attributes": {}
+    },
+    "sky_n343_wall_f_113": {
+        "source": "sky_n343",
+        "target": "wall_f_113",
+        "attributes": {}
+    },
+    "sky_n343_face_f_109": {
+        "source": "sky_n343",
+        "target": "face_f_109",
+        "attributes": {}
+    },
+    "sky_n343_wall_n280": {
+        "source": "sky_n343",
+        "target": "wall_n280",
+        "attributes": {}
+    },
+    "sky_n343_wall_n281": {
+        "source": "sky_n343",
+        "target": "wall_n281",
+        "attributes": {}
+    },
+    "sky_n343_wall_n293": {
+        "source": "sky_n343",
+        "target": "wall_n293",
+        "attributes": {}
+    },
+    "0x120004e5304040_face_f_13": {
+        "source": "0x120004e5304040",
+        "target": "face_f_13",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x120004e5304040_face_f_38": {
+        "source": "0x120004e5304040",
+        "target": "face_f_38",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x120004e5304040_wall_f_16": {
+        "source": "0x120004e5304040",
+        "target": "wall_f_16",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x120004e5304040_wall_f_17": {
+        "source": "0x120004e5304040",
+        "target": "wall_f_17",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x120004e5304040_wall_f_18": {
+        "source": "0x120004e5304040",
+        "target": "wall_f_18",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x120004e5304040_wall_f_15": {
+        "source": "0x120004e5304040",
+        "target": "wall_f_15",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12000c443050g6_face_f_14": {
+        "source": "0x12000c443050g6",
+        "target": "face_f_14",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x12000c443050g6_face_f_39": {
+        "source": "0x12000c443050g6",
+        "target": "face_f_39",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x12000c443050g6_wall_f_19": {
+        "source": "0x12000c443050g6",
+        "target": "wall_f_19",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12000c443050g6_wall_f_20": {
+        "source": "0x12000c443050g6",
+        "target": "wall_f_20",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12000c443050g6_wall_f_21": {
+        "source": "0x12000c443050g6",
+        "target": "wall_f_21",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12000c443050g6_wall_n233": {
+        "source": "0x12000c443050g6",
+        "target": "wall_n233",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12000c443050g6_wall_n234": {
+        "source": "0x12000c443050g6",
+        "target": "wall_n234",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x122004e5334040_face_f_38": {
+        "source": "0x122004e5334040",
+        "target": "face_f_38",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x122004e5334040_face_f_51": {
+        "source": "0x122004e5334040",
+        "target": "face_f_51",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x122004e5334040_wall_f_43": {
+        "source": "0x122004e5334040",
+        "target": "wall_f_43",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x122004e5334040_wall_f_40": {
+        "source": "0x122004e5334040",
+        "target": "wall_f_40",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x122004e5334040_wall_f_41": {
+        "source": "0x122004e5334040",
+        "target": "wall_f_41",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x122004e5334040_wall_f_42": {
+        "source": "0x122004e5334040",
+        "target": "wall_f_42",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12200c443350g6_face_f_39": {
+        "source": "0x12200c443350g6",
+        "target": "face_f_39",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x12200c443350g6_face_f_52": {
+        "source": "0x12200c443350g6",
+        "target": "face_f_52",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x12200c443350g6_wall_f_44": {
+        "source": "0x12200c443350g6",
+        "target": "wall_f_44",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12200c443350g6_wall_f_45": {
+        "source": "0x12200c443350g6",
+        "target": "wall_f_45",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12200c443350g6_wall_f_46": {
+        "source": "0x12200c443350g6",
+        "target": "wall_f_46",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12200c443350g6_wall_n235": {
+        "source": "0x12200c443350g6",
+        "target": "wall_n235",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12200c443350g6_wall_n236": {
+        "source": "0x12200c443350g6",
+        "target": "wall_n236",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x124004e5364030_face_f_51": {
+        "source": "0x124004e5364030",
+        "target": "face_f_51",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x124004e5364030_face_f_80": {
+        "source": "0x124004e5364030",
+        "target": "face_f_80",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x124004e5364030_wall_f_53": {
+        "source": "0x124004e5364030",
+        "target": "wall_f_53",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x124004e5364030_wall_f_54": {
+        "source": "0x124004e5364030",
+        "target": "wall_f_54",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x124004e5364030_wall_f_55": {
+        "source": "0x124004e5364030",
+        "target": "wall_f_55",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x124004e5364030_wall_f_56": {
+        "source": "0x124004e5364030",
+        "target": "wall_f_56",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12400c443650g6_face_f_52": {
+        "source": "0x12400c443650g6",
+        "target": "face_f_52",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x12400c443650g6_face_f_81": {
+        "source": "0x12400c443650g6",
+        "target": "face_f_81",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x12400c443650g6_wall_f_57": {
+        "source": "0x12400c443650g6",
+        "target": "wall_f_57",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12400c443650g6_wall_f_58": {
+        "source": "0x12400c443650g6",
+        "target": "wall_f_58",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12400c443650g6_wall_f_59": {
+        "source": "0x12400c443650g6",
+        "target": "wall_f_59",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12400c443650g6_wall_n279": {
+        "source": "0x12400c443650g6",
+        "target": "wall_n279",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12400c443650g6_wall_n278": {
+        "source": "0x12400c443650g6",
+        "target": "wall_n278",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x126004e5394040_face_f_80": {
+        "source": "0x126004e5394040",
+        "target": "face_f_80",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x126004e5394040_face_f_109": {
+        "source": "0x126004e5394040",
+        "target": "face_f_109",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x126004e5394040_wall_f_83": {
+        "source": "0x126004e5394040",
+        "target": "wall_f_83",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x126004e5394040_wall_f_84": {
+        "source": "0x126004e5394040",
+        "target": "wall_f_84",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x126004e5394040_wall_f_85": {
+        "source": "0x126004e5394040",
+        "target": "wall_f_85",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x126004e5394040_wall_f_82": {
+        "source": "0x126004e5394040",
+        "target": "wall_f_82",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12600c443950g6_face_f_81": {
+        "source": "0x12600c443950g6",
+        "target": "face_f_81",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x12600c443950g6_face_f_110": {
+        "source": "0x12600c443950g6",
+        "target": "face_f_110",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x12600c443950g6_wall_f_86": {
+        "source": "0x12600c443950g6",
+        "target": "wall_f_86",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12600c443950g6_wall_f_87": {
+        "source": "0x12600c443950g6",
+        "target": "wall_f_87",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12600c443950g6_wall_f_88": {
+        "source": "0x12600c443950g6",
+        "target": "wall_f_88",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12600c443950g6_wall_n237": {
+        "source": "0x12600c443950g6",
+        "target": "wall_n237",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12600c443950g6_wall_n238": {
+        "source": "0x12600c443950g6",
+        "target": "wall_n238",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x128004e53c4040_face_f_109": {
+        "source": "0x128004e53c4040",
+        "target": "face_f_109",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x128004e53c4040_face_f_131": {
+        "source": "0x128004e53c4040",
+        "target": "face_f_131",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x128004e53c4040_wall_f_113": {
+        "source": "0x128004e53c4040",
+        "target": "wall_f_113",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x128004e53c4040_wall_f_114": {
+        "source": "0x128004e53c4040",
+        "target": "wall_f_114",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x128004e53c4040_wall_f_111": {
+        "source": "0x128004e53c4040",
+        "target": "wall_f_111",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x128004e53c4040_wall_f_112": {
+        "source": "0x128004e53c4040",
+        "target": "wall_f_112",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12800c443c50g6_face_f_110": {
+        "source": "0x12800c443c50g6",
+        "target": "face_f_110",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x12800c443c50g6_face_f_132": {
+        "source": "0x12800c443c50g6",
+        "target": "face_f_132",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x12800c443c50g6_wall_f_115": {
+        "source": "0x12800c443c50g6",
+        "target": "wall_f_115",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12800c443c50g6_wall_f_116": {
+        "source": "0x12800c443c50g6",
+        "target": "wall_f_116",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12800c443c50g6_wall_f_117": {
+        "source": "0x12800c443c50g6",
+        "target": "wall_f_117",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12800c443c50g6_wall_n239": {
+        "source": "0x12800c443c50g6",
+        "target": "wall_n239",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12800c443c50g6_wall_n240": {
+        "source": "0x12800c443c50g6",
+        "target": "wall_n240",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12a004e53f4040_face_f_131": {
+        "source": "0x12a004e53f4040",
+        "target": "face_f_131",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x12a004e53f4040_face_n334": {
+        "source": "0x12a004e53f4040",
+        "target": "face_n334",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x12a004e53f4040_wall_f_134": {
+        "source": "0x12a004e53f4040",
+        "target": "wall_f_134",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12a004e53f4040_wall_f_135": {
+        "source": "0x12a004e53f4040",
+        "target": "wall_f_135",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12a004e53f4040_wall_f_136": {
+        "source": "0x12a004e53f4040",
+        "target": "wall_f_136",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12a004e53f4040_wall_f_133": {
+        "source": "0x12a004e53f4040",
+        "target": "wall_f_133",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12a00c443f50g6_face_f_132": {
+        "source": "0x12a00c443f50g6",
+        "target": "face_f_132",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x12a00c443f50g6_face_f_148": {
+        "source": "0x12a00c443f50g6",
+        "target": "face_f_148",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x12a00c443f50g6_wall_f_137": {
+        "source": "0x12a00c443f50g6",
+        "target": "wall_f_137",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12a00c443f50g6_wall_f_138": {
+        "source": "0x12a00c443f50g6",
+        "target": "wall_f_138",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12a00c443f50g6_wall_f_139": {
+        "source": "0x12a00c443f50g6",
+        "target": "wall_f_139",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12a00c443f50g6_wall_n241": {
+        "source": "0x12a00c443f50g6",
+        "target": "wall_n241",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12a00c443f50g6_wall_n242": {
+        "source": "0x12a00c443f50g6",
+        "target": "wall_n242",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12c00c443i50g6_face_f_148": {
+        "source": "0x12c00c443i50g6",
+        "target": "face_f_148",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x12c00c443i50g6_face_f_159": {
+        "source": "0x12c00c443i50g6",
+        "target": "face_f_159",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x12c00c443i50g6_wall_f_149": {
+        "source": "0x12c00c443i50g6",
+        "target": "wall_f_149",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12c00c443i50g6_wall_f_150": {
+        "source": "0x12c00c443i50g6",
+        "target": "wall_f_150",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12c00c443i50g6_wall_f_151": {
+        "source": "0x12c00c443i50g6",
+        "target": "wall_f_151",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12c00c443i50g6_wall_n243": {
+        "source": "0x12c00c443i50g6",
+        "target": "wall_n243",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12c00c443i50g6_wall_n244": {
+        "source": "0x12c00c443i50g6",
+        "target": "wall_n244",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12f00c443050g6_face_f_159": {
+        "source": "0x12f00c443050g6",
+        "target": "face_f_159",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x12f00c443050g6_face_n340": {
+        "source": "0x12f00c443050g6",
+        "target": "face_n340",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x12f00c443050g6_wall_f_160": {
+        "source": "0x12f00c443050g6",
+        "target": "wall_f_160",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12f00c443050g6_wall_f_161": {
+        "source": "0x12f00c443050g6",
+        "target": "wall_f_161",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12f00c443050g6_wall_f_162": {
+        "source": "0x12f00c443050g6",
+        "target": "wall_f_162",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12f00c443050g6_wall_n245": {
+        "source": "0x12f00c443050g6",
+        "target": "wall_n245",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x12f00c443050g6_wall_n246": {
+        "source": "0x12f00c443050g6",
+        "target": "wall_n246",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc200gi64305hbi_face_n299": {
+        "source": "0xc200gi64305hbi",
+        "target": "face_n299",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0xc200gi64305hbi_face_n305": {
+        "source": "0xc200gi64305hbi",
+        "target": "face_n305",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0xc200gi64305hbi_wall_f_17": {
+        "source": "0xc200gi64305hbi",
+        "target": "wall_f_17",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc200gi64305hbi_wall_f_7": {
+        "source": "0xc200gi64305hbi",
+        "target": "wall_f_7",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc200gi64305hbi_wall_f_8": {
+        "source": "0xc200gi64305hbi",
+        "target": "wall_f_8",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc200gi64305hbi_wall_f_9": {
+        "source": "0xc200gi64305hbi",
+        "target": "wall_f_9",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc200gi64305hbi_wall_n285": {
+        "source": "0xc200gi64305hbi",
+        "target": "wall_n285",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk200881d304gfj_face_n301": {
+        "source": "0xk200881d304gfj",
+        "target": "face_n301",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0xk200881d304gfj_face_n307": {
+        "source": "0xk200881d304gfj",
+        "target": "face_n307",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0xk200881d304gfj_wall_f_18": {
+        "source": "0xk200881d304gfj",
+        "target": "wall_f_18",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk200881d304gfj_wall_n247": {
+        "source": "0xk200881d304gfj",
+        "target": "wall_n247",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk200881d304gfj_wall_f_11": {
+        "source": "0xk200881d304gfj",
+        "target": "wall_f_11",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk200881d304gfj_wall_n287": {
+        "source": "0xk200881d304gfj",
+        "target": "wall_n287",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xd200de9g303b5c_face_n303": {
+        "source": "0xd200de9g303b5c",
+        "target": "face_n303",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0xd200de9g303b5c_face_n309": {
+        "source": "0xd200de9g303b5c",
+        "target": "face_n309",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0xd200de9g303b5c_wall_f_6": {
+        "source": "0xd200de9g303b5c",
+        "target": "wall_f_6",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xd200de9g303b5c_wall_n286": {
+        "source": "0xd200de9g303b5c",
+        "target": "wall_n286",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xd200de9g303b5c_wall_n287": {
+        "source": "0xd200de9g303b5c",
+        "target": "wall_n287",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x52008ahb303g79_face_n304": {
+        "source": "0x52008ahb303g79",
+        "target": "face_n304",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x52008ahb303g79_face_n310": {
+        "source": "0x52008ahb303g79",
+        "target": "face_n310",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x52008ahb303g79_wall_f_12": {
+        "source": "0x52008ahb303g79",
+        "target": "wall_f_12",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x52008ahb303g79_wall_f_15": {
+        "source": "0x52008ahb303g79",
+        "target": "wall_f_15",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x52008ahb303g79_wall_n286": {
+        "source": "0x52008ahb303g79",
+        "target": "wall_n286",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc220gi64335hbi_face_n305": {
+        "source": "0xc220gi64335hbi",
+        "target": "face_n305",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0xc220gi64335hbi_face_n317": {
+        "source": "0xc220gi64335hbi",
+        "target": "face_n317",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0xc220gi64335hbi_wall_f_42": {
+        "source": "0xc220gi64335hbi",
+        "target": "wall_f_42",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc220gi64335hbi_wall_f_32": {
+        "source": "0xc220gi64335hbi",
+        "target": "wall_f_32",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc220gi64335hbi_wall_f_33": {
+        "source": "0xc220gi64335hbi",
+        "target": "wall_f_33",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc220gi64335hbi_wall_f_34": {
+        "source": "0xc220gi64335hbi",
+        "target": "wall_f_34",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc220gi64335hbi_wall_n288": {
+        "source": "0xc220gi64335hbi",
+        "target": "wall_n288",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk220881d334gfj_face_n307": {
+        "source": "0xk220881d334gfj",
+        "target": "face_n307",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0xk220881d334gfj_face_n319": {
+        "source": "0xk220881d334gfj",
+        "target": "face_n319",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0xk220881d334gfj_wall_f_43": {
+        "source": "0xk220881d334gfj",
+        "target": "wall_f_43",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk220881d334gfj_wall_n250": {
+        "source": "0xk220881d334gfj",
+        "target": "wall_n250",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk220881d334gfj_wall_f_36": {
+        "source": "0xk220881d334gfj",
+        "target": "wall_f_36",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk220881d334gfj_wall_n290": {
+        "source": "0xk220881d334gfj",
+        "target": "wall_n290",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xd220de9g333b5c_face_n309": {
+        "source": "0xd220de9g333b5c",
+        "target": "face_n309",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0xd220de9g333b5c_face_n321": {
+        "source": "0xd220de9g333b5c",
+        "target": "face_n321",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0xd220de9g333b5c_wall_f_31": {
+        "source": "0xd220de9g333b5c",
+        "target": "wall_f_31",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xd220de9g333b5c_wall_n289": {
+        "source": "0xd220de9g333b5c",
+        "target": "wall_n289",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xd220de9g333b5c_wall_n290": {
+        "source": "0xd220de9g333b5c",
+        "target": "wall_n290",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x52208ahb333g79_face_n310": {
+        "source": "0x52208ahb333g79",
+        "target": "face_n310",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x52208ahb333g79_face_n322": {
+        "source": "0x52208ahb333g79",
+        "target": "face_n322",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x52208ahb333g79_wall_f_37": {
+        "source": "0x52208ahb333g79",
+        "target": "wall_f_37",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x52208ahb333g79_wall_f_40": {
+        "source": "0x52208ahb333g79",
+        "target": "wall_f_40",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x52208ahb333g79_wall_n289": {
+        "source": "0x52208ahb333g79",
+        "target": "wall_n289",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk280881d3c4gfj_face_n345": {
+        "source": "0xk280881d3c4gfj",
+        "target": "face_n345",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0xk280881d3c4gfj_face_n330": {
+        "source": "0xk280881d3c4gfj",
+        "target": "face_n330",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0xk280881d3c4gfj_wall_f_114": {
+        "source": "0xk280881d3c4gfj",
+        "target": "wall_f_114",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk280881d3c4gfj_wall_n273": {
+        "source": "0xk280881d3c4gfj",
+        "target": "wall_n273",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk280881d3c4gfj_wall_f_108": {
+        "source": "0xk280881d3c4gfj",
+        "target": "wall_f_108",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk280881d3c4gfj_wall_n296": {
+        "source": "0xk280881d3c4gfj",
+        "target": "wall_n296",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xd280de9g3c3b5c_face_n346": {
+        "source": "0xd280de9g3c3b5c",
+        "target": "face_n346",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0xd280de9g3c3b5c_face_n332": {
+        "source": "0xd280de9g3c3b5c",
+        "target": "face_n332",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0xd280de9g3c3b5c_wall_f_97": {
+        "source": "0xd280de9g3c3b5c",
+        "target": "wall_f_97",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xd280de9g3c3b5c_wall_n295": {
+        "source": "0xd280de9g3c3b5c",
+        "target": "wall_n295",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xd280de9g3c3b5c_wall_n296": {
+        "source": "0xd280de9g3c3b5c",
+        "target": "wall_n296",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x52808ahb3c3g79_face_n347": {
+        "source": "0x52808ahb3c3g79",
+        "target": "face_n347",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x52808ahb3c3g79_face_n333": {
+        "source": "0x52808ahb3c3g79",
+        "target": "face_n333",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x52808ahb3c3g79_wall_f_98": {
+        "source": "0x52808ahb3c3g79",
+        "target": "wall_f_98",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x52808ahb3c3g79_wall_f_111": {
+        "source": "0x52808ahb3c3g79",
+        "target": "wall_f_111",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x52808ahb3c3g79_wall_n295": {
+        "source": "0x52808ahb3c3g79",
+        "target": "wall_n295",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk2a0c81d3f4gfj_face_n330": {
+        "source": "0xk2a0c81d3f4gfj",
+        "target": "face_n330",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0xk2a0c81d3f4gfj_face_n336": {
+        "source": "0xk2a0c81d3f4gfj",
+        "target": "face_n336",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0xk2a0c81d3f4gfj_wall_f_136": {
+        "source": "0xk2a0c81d3f4gfj",
+        "target": "wall_f_136",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk2a0c81d3f4gfj_wall_f_129": {
+        "source": "0xk2a0c81d3f4gfj",
+        "target": "wall_f_129",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk2a0c81d3f4gfj_wall_f_127": {
+        "source": "0xk2a0c81d3f4gfj",
+        "target": "wall_f_127",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xk2a0c81d3f4gfj_wall_n298": {
+        "source": "0xk2a0c81d3f4gfj",
+        "target": "wall_n298",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xd2a0de9g3f3b5c_face_n332": {
+        "source": "0xd2a0de9g3f3b5c",
+        "target": "face_n332",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0xd2a0de9g3f3b5c_face_n338": {
+        "source": "0xd2a0de9g3f3b5c",
+        "target": "face_n338",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0xd2a0de9g3f3b5c_wall_f_128": {
+        "source": "0xd2a0de9g3f3b5c",
+        "target": "wall_f_128",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xd2a0de9g3f3b5c_wall_n297": {
+        "source": "0xd2a0de9g3f3b5c",
+        "target": "wall_n297",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xd2a0de9g3f3b5c_wall_n298": {
+        "source": "0xd2a0de9g3f3b5c",
+        "target": "wall_n298",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x52a08ahb3f3g79_face_n333": {
+        "source": "0x52a08ahb3f3g79",
+        "target": "face_n333",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x52a08ahb3f3g79_face_n339": {
+        "source": "0x52a08ahb3f3g79",
+        "target": "face_n339",
+        "attributes": {
+            "attr": "ceiling"
+        }
+    },
+    "0x52a08ahb3f3g79_wall_f_130": {
+        "source": "0x52a08ahb3f3g79",
+        "target": "wall_f_130",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x52a08ahb3f3g79_wall_f_133": {
+        "source": "0x52a08ahb3f3g79",
+        "target": "wall_f_133",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x52a08ahb3f3g79_wall_n297": {
+        "source": "0x52a08ahb3f3g79",
+        "target": "wall_n297",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x020042k0303gg8_wall_f_10": {
+        "source": "0x020042k0303gg8",
+        "target": "wall_f_10",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x020042k0303gg8_wall_n247": {
+        "source": "0x020042k0303gg8",
+        "target": "wall_n247",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x020042k0303gg8_wall_n285": {
+        "source": "0x020042k0303gg8",
+        "target": "wall_n285",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x022042k0333gg8_wall_f_35": {
+        "source": "0x022042k0333gg8",
+        "target": "wall_f_35",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x022042k0333gg8_wall_n250": {
+        "source": "0x022042k0333gg8",
+        "target": "wall_n250",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x022042k0333gg8_wall_n288": {
+        "source": "0x022042k0333gg8",
+        "target": "wall_n288",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x028083g03c3gh8_wall_f_107": {
+        "source": "0x028083g03c3gh8",
+        "target": "wall_f_107",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x028083g03c3gh8_wall_n283": {
+        "source": "0x028083g03c3gh8",
+        "target": "wall_n283",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x028083g03c3gh8_wall_n291": {
+        "source": "0x028083g03c3gh8",
+        "target": "wall_n291",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x3280h0g43c4b3g_face_n342": {
+        "source": "0x3280h0g43c4b3g",
+        "target": "face_n342",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0x3280h0g43c4b3g_wall_f_105": {
+        "source": "0x3280h0g43c4b3g",
+        "target": "wall_f_105",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x3280h0g43c4b3g_wall_f_106": {
+        "source": "0x3280h0g43c4b3g",
+        "target": "wall_f_106",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x3280h0g43c4b3g_wall_n291": {
+        "source": "0x3280h0g43c4b3g",
+        "target": "wall_n291",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x3280h0g43c4b3g_wall_n292": {
+        "source": "0x3280h0g43c4b3g",
+        "target": "wall_n292",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x02808jh03c3eaa_wall_n281": {
+        "source": "0x02808jh03c3eaa",
+        "target": "wall_n281",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x02808jh03c3eaa_wall_f_104": {
+        "source": "0x02808jh03c3eaa",
+        "target": "wall_f_104",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x02808jh03c3eaa_wall_n292": {
+        "source": "0x02808jh03c3eaa",
+        "target": "wall_n292",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x028042k03c3gg8_wall_n283": {
+        "source": "0x028042k03c3gg8",
+        "target": "wall_n283",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x028042k03c3gg8_wall_n273": {
+        "source": "0x028042k03c3gg8",
+        "target": "wall_n273",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x028042k03c3gg8_wall_n293": {
+        "source": "0x028042k03c3gg8",
+        "target": "wall_n293",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc2808i643c5gbi_face_n343": {
+        "source": "0xc2808i643c5gbi",
+        "target": "face_n343",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0xc2808i643c5gbi_wall_f_113": {
+        "source": "0xc2808i643c5gbi",
+        "target": "wall_f_113",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc2808i643c5gbi_wall_n280": {
+        "source": "0xc2808i643c5gbi",
+        "target": "wall_n280",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc2808i643c5gbi_wall_f_103": {
+        "source": "0xc2808i643c5gbi",
+        "target": "wall_f_103",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc2808i643c5gbi_wall_n281": {
+        "source": "0xc2808i643c5gbi",
+        "target": "wall_n281",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xc2808i643c5gbi_wall_n293": {
+        "source": "0xc2808i643c5gbi",
+        "target": "wall_n293",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xf280cj0k3c5g3k_face_n344": {
+        "source": "0xf280cj0k3c5g3k",
+        "target": "face_n344",
+        "attributes": {
+            "attr": "floor"
+        }
+    },
+    "0xf280cj0k3c5g3k_wall_f_112": {
+        "source": "0xf280cj0k3c5g3k",
+        "target": "wall_f_112",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xf280cj0k3c5g3k_wall_f_99": {
+        "source": "0xf280cj0k3c5g3k",
+        "target": "wall_f_99",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xf280cj0k3c5g3k_wall_f_100": {
+        "source": "0xf280cj0k3c5g3k",
+        "target": "wall_f_100",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xf280cj0k3c5g3k_wall_f_101": {
+        "source": "0xf280cj0k3c5g3k",
+        "target": "wall_f_101",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0xf280cj0k3c5g3k_wall_n294": {
+        "source": "0xf280cj0k3c5g3k",
+        "target": "wall_n294",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x02808eg03c3f48_wall_f_102": {
+        "source": "0x02808eg03c3f48",
+        "target": "wall_f_102",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x02808eg03c3f48_wall_n280": {
+        "source": "0x02808eg03c3f48",
+        "target": "wall_n280",
+        "attributes": {
+            "attr": "wall"
+        }
+    },
+    "0x02808eg03c3f48_wall_n294": {
+        "source": "0x02808eg03c3f48",
+        "target": "wall_n294",
+        "attributes": {
+            "attr": "wall"
+        }
+    }
+}
